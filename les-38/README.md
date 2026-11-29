@@ -76,6 +76,28 @@
 - Повседневные действия — *zich wassen*, *zich aankleden*, *zich haasten*, *zich voorstellen*, *zich concentreren op*, *zich vergissen in*, *zich aanpassen aan*, *zich opgeven voor*.
 - Предлоги лучше учить вместе с глаголом — *zich ergeren aan het lawaai*, *zich verheugen op de vakantie*, *zich schamen voor zijn gedrag*. В *zich aanpassen aan* первое *aan* входит в глагол, второе вводит дополнение — *Ik pas me aan de situatie aan*.
 
+### Новые глаголы и выражения в предложениях
+
+| Глагол или выражение | Пример | Перевод |
+| --- | --- | --- |
+| zich vervelen | De kinderen **vervelen zich** in de auto. | Дети скучают в машине. |
+| zich vergissen in | Ik **vergis me in** de datum van het festival. | Я ошибаюсь в дате фестиваля. |
+| zich voorstellen | Bij de eerste les **stel** ik **me** aan de groep **voor**. | На первом уроке я представляюсь группе. |
+| zich wassen | Na het sporten **was** ik **me**. | После тренировки я моюсь. |
+| zich haasten | We **haasten ons** naar het station. | Мы спешим на вокзал. |
+| zich schamen voor | Hij **schaamt zich voor** zijn gedrag. | Он стыдится своего поведения. |
+| zich aankleden | Na het zwemmen **kleden** de kinderen **zich** snel **aan**. | После плавания дети быстро одеваются. |
+| zich aanpassen aan | We **passen ons aan** het weer **aan**. | Мы приспосабливаемся к погоде. |
+| zich opgeven voor | Ik **geef me op voor** de cursus Nederlands. | Я записываюсь на курс нидерландского. |
+| zich thuis voelen | Bij mijn oma **voel** ik **me thuis**. | У бабушки я чувствую себя как дома. |
+| bij zich hebben | **Heb** je je kaartje **bij je**? | У тебя с собой билет? |
+| genezen | Mijn zus **is** na een week **genezen**. | Моя сестра выздоровела через неделю. |
+| overgeven | De verpleegkundige **geeft** de zorg voor de patiënt **over** aan haar collega. | Медсестра передаёт коллеге заботу о пациенте. |
+| uitgeven | Deze maand **geef** ik weinig geld **uit** aan kleding. | В этом месяце я трачу мало денег на одежду. |
+| bidden | Voor het eten **bidt** mijn opa. | Перед едой мой дедушка молится. |
+| vastzitten | Mijn sleutel **zit vast** in het slot. | Мой ключ застрял в замке. |
+| doorgeven (передавать предмет дальше) | **Geef** je het brood even **door**? | Передашь хлеб? |
+
 ## Письменная практика
 
 На доске нужно было подобрать местоимения и перевести предложения в два прошедших времени. В домашней работе раздел 10 тренирует местоимения в новых фразах. В разделе 13 у каждого примера два ответа — в imperfectum и perfectum.
