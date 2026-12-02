@@ -58,7 +58,7 @@ This makes later exercises richer: homework for `les-06` can use words from earl
    - the current lesson summary,
    - grammar learned so far,
    - the cumulative vocabulary in `WORDS.md`.
-5. Every generated homework set includes a dedicated exercise testing Dutch grammar terms and exercise instructions from the screenshots, with Russian prompts and an answer key. A screenshot heading such as `huiswerk` or «домашняя работа» supplies only new words and expressions. The homework format is defined in `CODEX.md`.
+5. Starting with the lesson of 2 December 2026, exercise 7 practises reflexive verbs and pronouns. That lesson uses its own source verbs; subsequent lessons draw on the verbs already learned in `WORDS.md`. A screenshot heading such as `huiswerk` or «домашняя работа» supplies only new words and expressions. The homework format is defined in `CODEX.md`.
 6. Every new homework set also includes a listening dictation of 15–20 sentences covering learned grammar. Recordings use all five Dutch voices (Netherlands and Belgium) in random order at normal speed; the exact transcript appears in the separate answer key. Existing lessons are not retroactively rewritten.
 
 ## Generate dictation audio

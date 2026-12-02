@@ -1,0 +1,117 @@
+{
+  "schema_version": 1,
+  "engine": "edge-tts",
+  "engine_version": "7.3.1",
+  "rate": "+0%",
+  "seed": 8454320410941897341,
+  "items": [
+    {
+      "number": 1,
+      "text": "Mijn buurvrouw bakt een taart en haar zoon maakt koffie.",
+      "voice": "nl-NL-ColetteNeural",
+      "file": "01.mp3"
+    },
+    {
+      "number": 2,
+      "text": "Toen het feest begon, stond de fiets nog buiten.",
+      "voice": "nl-BE-DenaNeural",
+      "file": "02.mp3"
+    },
+    {
+      "number": 3,
+      "text": "Jullie mogen twee vrienden meenemen.",
+      "voice": "nl-BE-ArnaudNeural",
+      "file": "03.mp3"
+    },
+    {
+      "number": 4,
+      "text": "Ik zal je straks mijn nieuwe fiets laten zien.",
+      "voice": "nl-NL-MaartenNeural",
+      "file": "04.mp3"
+    },
+    {
+      "number": 5,
+      "text": "Mijn eerste bijbaantje was in een winkel.",
+      "voice": "nl-NL-MaartenNeural",
+      "file": "05.mp3"
+    },
+    {
+      "number": 6,
+      "text": "Welke traditie wil jij behouden?",
+      "voice": "nl-BE-ArnaudNeural",
+      "file": "06.mp3"
+    },
+    {
+      "number": 7,
+      "text": "Vroeger vierde mijn broer zijn verjaardag thuis.",
+      "voice": "nl-NL-FennaNeural",
+      "file": "07.mp3"
+    },
+    {
+      "number": 8,
+      "text": "Ze komt naar het feest om onze buren te ontmoeten.",
+      "voice": "nl-BE-DenaNeural",
+      "file": "08.mp3"
+    },
+    {
+      "number": 9,
+      "text": "Ik herinner me de naam van het festival niet meer.",
+      "voice": "nl-NL-FennaNeural",
+      "file": "09.mp3"
+    },
+    {
+      "number": 10,
+      "text": "We gaan naar huis, want onze dochter is moe.",
+      "voice": "nl-NL-ColetteNeural",
+      "file": "10.mp3"
+    },
+    {
+      "number": 11,
+      "text": "Als ik geen tijd heb, bel ik mijn zus.",
+      "voice": "nl-BE-ArnaudNeural",
+      "file": "11.mp3"
+    },
+    {
+      "number": 12,
+      "text": "Hij lacht omdat hij het cadeau al ziet.",
+      "voice": "nl-NL-MaartenNeural",
+      "file": "12.mp3"
+    },
+    {
+      "number": 13,
+      "text": "Hoe bevalt het je in je nieuwe huis?",
+      "voice": "nl-NL-FennaNeural",
+      "file": "13.mp3"
+    },
+    {
+      "number": 14,
+      "text": "De gasten hebben drie flessen water gekocht.",
+      "voice": "nl-BE-DenaNeural",
+      "file": "14.mp3"
+    },
+    {
+      "number": 15,
+      "text": "Mijn vader scheert zich voor het feest.",
+      "voice": "nl-BE-DenaNeural",
+      "file": "15.mp3"
+    },
+    {
+      "number": 16,
+      "text": "Morgen schrijf ik me voor een cursus in.",
+      "voice": "nl-NL-ColetteNeural",
+      "file": "16.mp3"
+    },
+    {
+      "number": 17,
+      "text": "Wil je koffie of drink je liever thee?",
+      "voice": "nl-NL-FennaNeural",
+      "file": "17.mp3"
+    },
+    {
+      "number": 18,
+      "text": "De kinderen moeten hun jassen ophangen.",
+      "voice": "nl-NL-ColetteNeural",
+      "file": "18.mp3"
+    }
+  ]
+}

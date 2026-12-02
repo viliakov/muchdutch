@@ -116,16 +116,20 @@ Use 15–20 items per section unless a different count is given below. The numbe
 4. **Purpose and evaluation with `om … te`.** Mix statements, yes/no and question-word questions, present, past and future contexts where natural. Practise negation in either clause, evaluation (`Het is leuk om …`, `Ik vind het leuk om …`), separable verbs (`op te staan`) and familiar modals with a bare infinitive.
 5. **Negation.** Practise `niet`, `geen` and learned negative adverbs.
 6. **Questions.** Mix yes/no and question-word questions. Occasionally include a destination question with `naartoe`, leaving the Dutch wording to the learner.
-7. **Grammar terms and classroom instructions.** Ask for Dutch terms and instructions seen in the source, with earlier terms for revision. Use fewer items if necessary to stay within taught terminology. Add newly encountered terms to the word bank.
+7. **Reflexive verbs and pronouns.** Practise choosing the reflexive verb and matching the pronoun to the subject in Russian-to-Dutch sentences. For the lesson of 2026-12-02, use the reflexive verbs in that lesson's materials. From the following lesson onward, draw the verbs from the cumulative `WORDS.md` entries learned by the target lesson.
 8. **Personal, object and possessive pronouns.** Use exactly 15 items. Ten practise the full forms `hen` and `hun` across direct objects, indirect objects without a preposition, objects of prepositions and possessives. Five practise other pronouns.
 9. **Plural nouns.** Ask for the plural with its article. Include both singular noun genders across the examples.
-10. **Numbers, dates and times.** Include large cardinal and ordinal numbers, dates, years, and both conversational and timetable readings of clock times.
+
+Starting with the lesson of 2026-12-02, omit exercise 10 (numbers, dates and times). Keep numbers 11–14 in the worksheet and answer key.
+
 11. **Conjunctions and `toen`.** Practise learned conjunctions and all three uses of `toen` once taught: narrative sequence, reference to a past time, and a temporal subordinate clause. Vary clause position to practise inversion and verb-final order. For every Russian «потому что» in this section, specify `Подсказка: используйте want.` or `Подсказка: используйте omdat.` Give each as a primary answer at least once when both have been taught. Leave other conjunction choices to the learner.
 12. **Modal verbs.** Include `zullen` for promises or offers and several items with `hoeven niet te` / `geen … te`, including inversion and a separable verb. Contrast lack of necessity with prohibition (`niet mogen`). Let the learner select the modal verb from the Russian meaning.
 13. **Strong and irregular verbs.** Practise the taught verbs in new situations, including imperfectum and perfectum. Specify the tense while leaving the lexical verb to the learner.
 14. **Listening dictation.** Use the recording and transcript requirements below.
 
-The standard set has no standalone article, reflexive-pronoun or comparative/superlative section. Articles are still chosen independently in translation, and previously learned forms can appear naturally elsewhere. For possessive pronouns in written keys, include full and reduced forms where both fit (`jouw/je`, `mijn/m’n`, `zijn/z’n`). Use the full form alone when emphasis requires it.
+For the first homework set for the lesson of 2026-12-02 only, exercise 13 must practise all 32 verbs from the source table, including the mixed verbs. Expand the section beyond the usual 15–20 items to cover the full list: dragen, slaan, vragen, bezoeken, brengen, denken, kopen, verkopen, zoeken, bestaan, doen, gaan, staan, verstaan, zien, houden, laten, lopen, roepen, slapen, vallen, hangen, vangen, komen, weten, worden, zeggen, bakken, heten, lachen, raden, wassen.
+
+The standard set has no standalone article or comparative/superlative section. Articles are still chosen independently in translation, and previously learned forms can appear naturally elsewhere. For possessive pronouns in written keys, include full and reduced forms where both fit (`jouw/je`, `mijn/m’n`, `zijn/z’n`). Use the full form alone when emphasis requires it.
 
 ### Unfamiliar vocabulary
 
