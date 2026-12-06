@@ -4,7 +4,7 @@ Use this repo to help the user learn Dutch from lesson screenshots and generated
 
 ## Lesson Generation Skill
 
-For new lesson materials and homework requests, use `$dutch-lesson` and follow [its workflow](.agents/skills/dutch-lesson/SKILL.md). The skill is stored in the project's `.agents/skills` directory for automatic discovery. The generator and the independent reviewer both use this file as the source of course requirements. Keep detailed course requirements here instead of duplicating them in the skill. Checking the learner's answers is a separate task.
+For new lesson materials and homework requests, use `$dutch-lesson` and follow [its workflow](.agents/skills/dutch-lesson/SKILL.md). The skill is stored in the project's `.agents/skills` directory for automatic discovery. The generator and the independent reviewer both use this file as the source of course requirements. Keep only reusable course requirements here and avoid duplicating them in the skill. Checking the learner's answers is a separate task.
 
 ## Main Goal
 
@@ -102,13 +102,13 @@ When adding to `WORDS.md`:
 
 ## Homework format
 
-Use this section as the complete template for each new set, including sets requested separately. The user may request a shorter set or a narrower topic. Base the content on the lesson source, the summary and material learned by that point. Use earlier lessons as evidence of what has been taught. When creating practice for an earlier stage, omit constructions that have not yet been taught and number the applicable sections consecutively.
+Use this section as the complete template for each new set, including sets requested separately. The user may request a shorter set or a narrower topic. Base the content on the lesson source, the summary and material learned by that point. Use earlier lessons as evidence of what has been taught. When creating practice for an earlier stage, omit constructions that have not yet been taught.
 
 Write learner-facing headings, instructions, cues and explanations in Russian, and target forms and answers in Dutch. Use Russian-to-Dutch translation for sentence production. Include an English-to-Dutch section only on explicit request; its sentences must differ in meaning from those in the Russian section. Target A2 with familiar words and sentence patterns. When practising inversion after an initial adverbial, prefer a simple verb–subject sequence unless the exercise specifically practises another construction. Mix current and previously taught vocabulary across the set and provide a numbered answer for each item and sub-item. Use closed tasks that the learner can check independently.
 
 ### Section order and size
 
-Use 15–20 items per section unless a different count is given below. The numbered list specifies the order in the worksheet and separate answer key.
+Use 15–20 items per section unless a different count is given below. Use the order below and number the included sections consecutively from 1, using the same numbers in the worksheet and answer key.
 
 1. **New words in context.** Give a Russian cue and a Dutch sentence with one or more gaps. Test new words, expressions and new meanings from this lesson. Use as many items as needed for coverage.
 2. **All target vocabulary.** Test the full set of target words, expressions and meanings in recall or translation, including previously known words practised in the source. Use as many items as necessary. Each target must also occur in a learner task elsewhere in the set, in a different context. Inflected forms count when they practise the intended meaning. An entry in a heading, hint, word list or key alone does not count. Verify both numbered occurrences for each target before delivery and keep that coverage map out of the learner files.
@@ -116,18 +116,22 @@ Use 15–20 items per section unless a different count is given below. The numbe
 4. **Purpose and evaluation with `om … te`.** Mix statements, yes/no and question-word questions, present, past and future contexts where natural. Practise negation in either clause, evaluation (`Het is leuk om …`, `Ik vind het leuk om …`), separable verbs (`op te staan`) and familiar modals with a bare infinitive.
 5. **Negation.** Practise `niet`, `geen` and learned negative adverbs.
 6. **Questions.** Mix yes/no and question-word questions. Occasionally include a destination question with `naartoe`, leaving the Dutch wording to the learner.
-7. **Reflexive verbs and pronouns.** Practise choosing the reflexive verb and matching the pronoun to the subject in Russian-to-Dutch sentences. For the lesson of 2026-12-02, use the reflexive verbs in that lesson's materials. From the following lesson onward, draw the verbs from the cumulative `WORDS.md` entries learned by the target lesson.
+7. **Reflexive verbs and pronouns.** Practise choosing the reflexive verb and matching the pronoun to the subject in Russian-to-Dutch sentences. Choose verbs from the cumulative `WORDS.md` entries learned by the target lesson.
 8. **Personal, object and possessive pronouns.** Use exactly 15 items. Ten practise the full forms `hen` and `hun` across direct objects, indirect objects without a preposition, objects of prepositions and possessives. Five practise other pronouns.
 9. **Plural nouns.** Ask for the plural with its article. Include both singular noun genders across the examples.
-
-Starting with the lesson of 2026-12-02, omit exercise 10 (numbers, dates and times). Keep numbers 11–14 in the worksheet and answer key.
-
-11. **Conjunctions and `toen`.** Practise learned conjunctions and all three uses of `toen` once taught: narrative sequence, reference to a past time, and a temporal subordinate clause. Vary clause position to practise inversion and verb-final order. For every Russian «потому что» in this section, specify `Подсказка: используйте want.` or `Подсказка: используйте omdat.` Give each as a primary answer at least once when both have been taught. Leave other conjunction choices to the learner.
-12. **Modal verbs.** Include `zullen` for promises or offers and several items with `hoeven niet te` / `geen … te`, including inversion and a separable verb. Contrast lack of necessity with prohibition (`niet mogen`). Let the learner select the modal verb from the Russian meaning.
-13. **Strong and irregular verbs.** Practise the taught verbs in new situations, including imperfectum and perfectum. Specify the tense while leaving the lexical verb to the learner.
-14. **Listening dictation.** Use the recording and transcript requirements below.
-
-For the first homework set for the lesson of 2026-12-02 only, exercise 13 must practise all 32 verbs from the source table, including the mixed verbs. Expand the section beyond the usual 15–20 items to cover the full list: dragen, slaan, vragen, bezoeken, brengen, denken, kopen, verkopen, zoeken, bestaan, doen, gaan, staan, verstaan, zien, houden, laten, lopen, roepen, slapen, vallen, hangen, vangen, komen, weten, worden, zeggen, bakken, heten, lachen, raden, wassen.
+10. **Conjunctions and `toen`.** Use the following targets in the primary answers:
+    - Include `want`, `omdat`, `terwijl`, `als`, `dus`, `dat` («что») and `of` («ли» in an indirect question) at least once each.
+    - Include each of the three uses of `toen` at least once: narrative sequence («потом»), reference to a past time («тогда, в то время») and a temporal subordinate clause («когда»).
+    - Use `maar` («но»), `en` («и») and coordinating `of` («или») exactly once each in the section. Count `of` meaning «ли» separately.
+    - Vary clause position to practise inversion and verb-final order. For every Russian «потому что», specify `Подсказка: используйте want.` or `Подсказка: используйте omdat.` Leave other conjunction choices to the learner.
+11. **Modal verbs.** Give 18–20 Russian-to-Dutch sentences. Let the learner choose the modal verb from the Russian meaning. Use these minimum counts in the primary answers:
+    - `zullen`: two promises, two offers of help (`Zal ik …?`), one suggestion for joint action (`Zullen we …?`), one prediction about the future and one supposition about the present (e.g. `Hij zal wel thuis zijn.`).
+    - `hoeven`: two sentences with `niet … te` and two with `geen … te` for lack of necessity. Include inversion and a separable verb across these items.
+    - `mogen`: two prohibitions and one permission. Make the Russian wording distinguish prohibition («нельзя») from lack of necessity («не обязательно»).
+    - `kunnen`: two sentences about ability. `moeten`: one about necessity. `willen`: one about desire.
+    - Within those totals, use past-tense modal constructions in 3–4 sentences altogether. Include both imperfectum and perfectum, choosing verbs and contexts where each tense is natural. Specify the intended tense for those items in Russian.
+12. **Strong and irregular verbs.** Practise the taught verbs in new situations, including imperfectum and perfectum. Specify the tense while leaving the lexical verb to the learner.
+13. **Listening dictation.** Use the recording and transcript requirements below.
 
 The standard set has no standalone article or comparative/superlative section. Articles are still chosen independently in translation, and previously learned forms can appear naturally elsewhere. For possessive pronouns in written keys, include full and reduced forms where both fit (`jouw/je`, `mijn/m’n`, `zijn/z’n`). Use the full form alone when emphasis requires it.
 
@@ -143,9 +147,7 @@ If the task requires a particular Dutch form, name it (for example, «Испол
 
 ### Independent verb choice and learned constructions
 
-- In reflexive-pronoun and strong/irregular-verb translation exercises, let the learner choose the verb independently. Do not append routine Dutch infinitive hints such as `(zich wassen)` or `Beginnen; perfectum`. Keep explicitly required hints from the rules below, such as `aanmelden` / `inschrijven`, unfamiliar vocabulary and necessary ambiguity clarification; do not turn these exceptions into hints for every item. Follow the tense instructions above.
-- The user confirmed that `zijn + aan het + infinitive` has not been studied. Its appearance in a screenshot does not establish that it has been taught. Exclude it from generated practice, answer keys and dictation until the user says otherwise; use the familiar present tense where appropriate. A source note may mention that it remains unlearned.
-
+- In reflexive-pronoun and strong/irregular-verb translation exercises, let the learner choose the verb independently. Do not append routine Dutch infinitive hints such as `(zich wassen)` or `Beginnen; perfectum`. Give infinitive hints only when needed under the unfamiliar-vocabulary or ambiguous-verb rules. Follow the tense instructions above.
 - Use `dus` as a coordinating conjunction with subject–finite verb order, as taught: `Ik ben moe, dus ik blijf thuis.` Reserve connective-adverb inversion for when the learner has studied it.
 - Use the taught `om … te` and `hoeven … te` patterns. Reserve other infinitive constructions with `te` and advanced infinitive combinations for lessons where they have been taught.
 
@@ -182,25 +184,11 @@ If the task requires a particular Dutch form, name it (for example, «Испол
 - Distinguish locative `hier` / `daar` / `er` from impersonal subject `het` in weather and temperature expressions: `het is koud`; a place word does not replace that subject.
 - Apply these hints to newly generated work. Do not rewrite existing examples solely for this rule unless the user requests it.
 
-### Hints for `aanmelden` and `inschrijven`
-
-- When an exercise answer expects `aanmelden` or `inschrijven`, add a short Russian-labelled hint to each affected prompt naming the intended verb in its infinitive form: `Подсказка: используйте aanmelden.` or `Подсказка: используйте inschrijven.` Apply this to all relevant written exercise types, including translation and `om ... te` exercises.
-- Name only the intended verb; do not reveal its conjugated form or the complete answer. Ensure the answer key uses the verb named in the hint.
-- Apply this rule to newly generated exercises. Do not rewrite existing homework solely to add these hints unless the user requests it.
-
 ### Ambiguous verb choices in translation exercises
 
 - If a translation prompt leaves a choice between different Dutch verbs or constructions, but the key expects a particular one, make that choice clear with a short Russian-labelled infinitive hint. In particular, population statements such as «В городе 18000 жителей» can use `hebben` (a town has inhabitants) or `wonen` (people live in a town); specify the verb used in the key rather than making the learner guess it.
 - Keep hints limited to the intended verb, without revealing its grammatical form or the full translation. Continue to preserve initial adverbials and correct word order in the answer. This does not override independent choice of conjunctions and modal verbs in their dedicated exercises.
 - A different verb or construction is not automatically an error: accept grammatically correct translations that preserve the source meaning, and distinguish a valid alternative from failure to practise an explicitly requested verb. In exercises targeting another skill, such as number spelling, explain relevant alternatives in the key.
-- Apply this rule to new exercises and to existing items the user identifies as ambiguous; do not rewrite unrelated homework.
-
-### Hints for ambiguous `bij` / `naast` choices
-
-- In Russian-to-Dutch exercises, when spatial wording such as «у», «около», «возле» or «рядом с» leaves both `bij` and `naast` plausible, explicitly name the preposition used in the key: `Подсказка по предлогу: используйте bij.` or `Подсказка по предлогу: используйте naast.` The learner wants to know the intended interpretation, not guess the key's choice.
-- Keep the hint limited to the preposition; do not reveal the noun article or the full translated phrase. Use `bij` for proximity to a landmark and `naast` for an adjacent position where that is the intended meaning; do not imply that Russian «рядом» always maps to one of them.
-- Match the answer key to the hint. Where the original Russian wording permits an alternative spatial interpretation, explain the valid alternative in the key rather than treating a different preposition as automatically ungrammatical. Distinguish an acceptable translation from following the specified preposition for this item.
-- Apply this to newly generated Russian-source exercises and the current lesson's items identified by the user. Preserve learner answers and do not rewrite unrelated historical exercises.
 
 ### Unambiguous Russian question and address prompts
 

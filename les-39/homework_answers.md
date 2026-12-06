@@ -368,21 +368,24 @@
 
 ## 12. Модальные глаголы
 
-1. Ik zal de taart brengen.
-2. Zal ik de deur opendoen?
-3. Morgen hoeven we niet vroeg op te staan.
-4. Je hoeft geen cadeau te kopen.
-5. Je mag hier niet roken.
-6. Ze moet haar moeder bellen.
-7. We willen naar het festival gaan.
-8. Kunnen jullie zwemmen?
-9. De kinderen mogen in de tuin spelen.
-10. Ik hoef geen boeken mee te brengen.
-11. Vandaag hoeven de gasten niet te wachten.
-12. Ik zal jouw/je fiets naar de fietsenmaker brengen.
-13. Zal ik je helpen?
-14. Mijn/m’n broer kan brood bakken.
-15. We mogen ons niet met hun werk bemoeien.
+1. Ik zal je na het feest bellen.
+2. Vandaag hoeven de gasten niet in de keuken te helpen.
+3. In de bioscoop mogen we niet hard praten.
+4. Zal ik jouw/je tas dragen?
+5. Als kind kon Tom al brood bakken.
+6. Tom hoeft geen paraplu mee te nemen.
+7. Zullen we samen naar het festival gaan?
+8. Voor het sollicitatiegesprek moet ik het bedrijf bellen.
+9. Op zondag mochten we bij oma in de tuin spelen.
+10. Morgen zal het op het festival regenen.
+11. Na het feest hoef je de keuken niet op te ruimen.
+12. Zal ik de stoelen uit de keuken halen?
+13. Marit kan fietsen repareren.
+14. Bezoekers mogen niet roken in het museum.
+15. Kirsten zal nu wel in de bioscoop zijn.
+16. Ik heb altijd een rode fiets gewild.
+17. We hoeven geen kaartjes voor het festival te kopen.
+18. Ik zal op jouw/je verjaardag komen.
 
 ## 13. Сильные и неправильные глаголы
 
