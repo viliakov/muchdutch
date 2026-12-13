@@ -707,7 +707,7 @@ Columns:
 | de test | test | тест | noun | les-13 | school |
 | uitdoen | to switch off, to take off | выключать, снимать | verb | les-13 | separable: `de telefoon uitdoen` |
 | de baan | job | работа | noun | les-13, les-39, les-40 | `een leuke baan` |
-| trouwen | to marry | жениться, выходить замуж | verb | les-13, les-28, les-37, les-40 | `Wij gaan trouwen.`; repeated in les-19 [les-28] trouwde / trouwden; is getrouwd. Mijn broer is in mei getrouwd. Здесь вступать в брак; кого-либо венчать/регистрировать: hebben. [les-37] met elkaar trouwen |
+| trouwen | to marry | жениться, выходить замуж | verb | les-13, les-28, les-37, les-40, les-41 | `Wij gaan trouwen.`; repeated in les-19 [les-28] trouwde / trouwden; is getrouwd. Mijn broer is in mei getrouwd. Здесь вступать в брак; кого-либо венчать/регистрировать: hebben. [les-37] met elkaar trouwen |
 | het trouwfeest | wedding party | свадьба | noun | les-13 | event |
 | de gast | guest | гость | noun | les-13 | plural `de gasten` |
 | welkom | welcome | добро пожаловать | adjective | les-13 | `gasten zijn welkom`; also in les-06 |
@@ -853,7 +853,7 @@ Columns:
 | het humeur | mood | настроение | noun | les-15 | `een slecht humeur` |
 | vervelend | annoying, unpleasant | неприятно, досадно | adjective | les-15, les-28 | `Dat is vervelend!` [les-28] vervelender; het vervelendst. |
 | de moraal | moral (of a story) | мораль | noun | les-15 | `de moraal van dit verhaal` |
-| de uitnodiging | invitation | приглашение | noun | les-15 | luisteren |
+| de uitnodiging | invitation | приглашение | noun | les-15, les-41 | luisteren |
 | een feestje geven | to throw a party | устраивать вечеринку | phrase | les-15 | luisteren |
 | het cadeautje | small present | подарочек | noun | les-15, les-37, les-39 | diminutive of `het cadeau` [les-37] de cadeautjes |
 | ruilen | to swap, to exchange | обменивать | verb | les-15, les-24 | luisteren Perfectum: heeft geruild. |
@@ -861,7 +861,7 @@ Columns:
 | missen | to miss (someone/something) | скучать по | verb | les-15, les-39 | `Ik mis mijn familie.` |
 | overleden | deceased, passed away | умерший | adjective | les-15 | `Mijn moeder is overleden.` |
 | dol zijn op | to be keen on, to love | очень любить | phrase | les-15, les-32 | `Ik ben dol op fruit.` |
-| trakteren | to treat (pay for others) | угощать | verb | les-15 | `Ik trakteer!` |
+| trakteren | to treat (pay for others) | угощать | verb | les-15, les-41 | `Ik trakteer!` |
 | bestellen | to order | заказывать | verb | les-15, les-20 | restaurant or online-shopping context |
 | afrekenen | to settle the bill, to pay | расплачиваться | verb | les-15 | separable: `Mogen we afrekenen?` |
 | het rondje | round (of drinks) | круг (напитков) | noun | les-15 | `het eerste rondje betalen` |
@@ -1261,7 +1261,7 @@ Columns:
 | zich herinneren | — | помнить, вспоминать | reflexive verb | les-22, les-38, les-39 | Herinneren jullie je jullie eerste vakantie? |
 | zich verbazen over | — | удивляться чему-либо | reflexive verb | les-22 | Ik verbaas me over het aantal fietsen. |
 | zich zorgen maken over | — | беспокоиться о | reflexive phrase | les-22, les-31, les-33 | We maken ons zorgen over oma. |
-| zich ergeren aan | — | раздражаться из-за чего-либо | reflexive verb | les-22, les-38 | Ik erger me aan het lawaai. Причастие: geërgerd. |
+| zich ergeren aan | — | раздражаться из-за чего-либо | reflexive verb | les-22, les-38, les-41 | Ik erger me aan het lawaai. Причастие: geërgerd. |
 | zich aanmelden voor | — | записываться на; регистрироваться на | reflexive separable verb | les-22, les-40 | Ik meld me aan voor de cursus. U kunt zich aanmelden. |
 | zich verheugen op | — | с радостью ждать, предвкушать | reflexive verb | les-22, les-38 | Verheug jij je op de vakantie? |
 | elektrisch | — | электрический; с помощью электричества | adjective/adverb | les-22 | zich elektrisch scheren — бриться электробритвой |
@@ -1301,12 +1301,12 @@ Columns:
 | zich kammen | — | причёсываться | reflexive verb | les-23 | Ik kam me. |
 | zich afdrogen | — | вытираться насухо | reflexive verb | les-23 | Hij droogt zich af. |
 | zich klaarmaken | — | собираться, готовиться | reflexive verb | les-23 | Zij maakt zich klaar voor haar werk. |
-| zich ontspannen | — | расслабляться | reflexive verb | les-23 | Wij ontspannen ons. |
+| zich ontspannen | — | расслабляться | reflexive verb | les-23, les-41 | Wij ontspannen ons. |
 | zich omdraaien | — | оборачиваться | reflexive verb | les-23 | Hij draait zich om. |
 | zich concentreren op | — | сосредоточиваться на | reflexive verb | les-23, les-38, les-39 | Ik concentreer me op de les. |
 | zich inschrijven voor | — | записываться на | reflexive verb | les-23, les-39 | Wij schrijven ons in voor de cursus. |
 | zich bukken | — | нагибаться | reflexive verb | les-23 | Je moet je bukken. |
-| zich gedragen | — | вести себя | reflexive verb | les-23 | Jullie gedragen je goed. |
+| zich gedragen | — | вести себя | reflexive verb | les-23, les-41 | Jullie gedragen je goed. |
 | lang opblijven | — | поздно ложиться, долго не ложиться спать | word/phrase | les-23 | Ik blijf lang op. |
 | tijd buiten doorbrengen | — | проводить время на улице | word/phrase | les-23 | Ik breng tijd buiten door. |
 | sociale media gebruiken | — | пользоваться социальными сетями | word/phrase | les-23 | Ik gebruik sociale media. |
@@ -1438,7 +1438,7 @@ Columns:
 | --- | --- | --- | --- | --- | --- |
 | beginnen | — | начинать | verb | les-27, les-28, les-29, les-34, les-35 | begon / begonnen; is begonnen. [les-28] begon / begonnen; is begonnen. De les is al begonnen. [les-34] begon / begonnen; is begonnen |
 | blijven | — | оставаться | verb | les-27, les-28, les-29, les-30 | bleef / bleven; is gebleven. [les-28] bleef / bleven; is gebleven. Mijn zus is in de keuken gebleven. |
-| denken | — | думать | verb | les-27, les-39 | dacht / dachten; heeft gedacht. [les-39] dacht / dachten · gedacht |
+| denken | — | думать | verb | les-27, les-39, les-41 | dacht / dachten; heeft gedacht. [les-39] dacht / dachten · gedacht [les-41] denken aan iemand — думать о ком-либо, вспоминать кого-либо |
 | kijken | — | смотреть | verb | les-27, les-30 | keek / keken; heeft gekeken. |
 | zien | — | видеть | verb | les-27, les-39 | zag / zagen; heeft gezien. [les-39] zag / zagen · gezien |
 | snappen | — | понимать | verb | les-27 | snapte / snapten; heeft gesnapt; Ik snap de opdracht niet. |
@@ -1501,12 +1501,12 @@ Columns:
 | voorvallen | — | случаться | verb | les-28, les-30 | viel voor / vielen voor; is voorgevallen. Er is iets vervelends in de bus voorgevallen. |
 | lukken | — | удаваться, получаться | verb | les-28, les-30, les-34 | lukte / lukten; is gelukt. Het huiswerk is goed gelukt. [les-34] Dat lukt wel. Het is gelukt. |
 | mislukken | — | не удаваться | verb | les-28, les-30 | mislukte / mislukten; is mislukt. De taart is mislukt. |
-| slagen | — | сдавать экзамен, достигать цели | verb | les-28, les-29, les-39 | slaagde / slaagden; is geslaagd. Mijn broer is voor het examen geslaagd. |
+| slagen | — | сдавать экзамен, достигать цели | verb | les-28, les-29, les-39, les-41 | slaagde / slaagden; is geslaagd. Mijn broer is voor het examen geslaagd. |
 | zakken | — | опускаться; проваливать экзамен | verb | les-28, les-29 | zakte / zakten; is gezakt. De cursist is voor het examen gezakt. |
 | tegenvallen | — | разочаровывать, не оправдывать ожиданий | verb | les-28, les-30 | viel tegen / vielen tegen; is tegengevallen. Het eten is tegengevallen. |
 | afstuderen | — | оканчивать вуз | verb | les-28 | studeerde af / studeerden af; is afgestudeerd. Mijn dochter is vorig jaar afgestudeerd. |
 | bevallen | — | рожать ребёнка | verb | les-28, les-30 | beviel / bevielen; is bevallen. Mijn zus is van een dochter bevallen. В значении «нравиться»: heeft bevallen. |
-| overlijden | — | умирать | verb | les-28, les-30, les-40 | overleed / overleden; is overleden. Zijn opa is vorig jaar overleden. |
+| overlijden | — | умирать | verb | les-28, les-30, les-40, les-41 | overleed / overleden; is overleden. Zijn opa is vorig jaar overleden. |
 | sterven | — | умирать | verb | les-28, les-29 | stierf / stierven; is gestorven. De plant is gestorven. |
 | stijgen | — | подниматься, повышаться | verb | les-28, les-29, les-30 | steeg / stegen; is gestegen. De prijzen zijn gestegen. |
 | rijzen | — | подниматься, возрастать | verb | les-28, les-30 | rees / rezen; is gerezen. Het deeg is goed gerezen. |
@@ -1556,7 +1556,7 @@ Columns:
 | het rijbewijs | — | водительское удостоверение | noun | les-29, les-31 | Мн. ч.: de rijbewijzen. |
 | het buitenlandse geld | — | иностранная валюта | phrase | les-29 | Сочетание из источника; het geld — деньги, buitenlands — иностранный. |
 | de reisgids | — | путеводитель | noun | les-29 | Мн. ч.: de reisgidsen; здесь книга. |
-| het tijdschrift | — | журнал | noun | les-29 | Мн. ч.: de tijdschriften. |
+| het tijdschrift | — | журнал | noun | les-29, les-41 | Мн. ч.: de tijdschriften. |
 | de zwembroek | — | плавки | noun | les-29 | Мн. ч.: de zwembroeken; в нидерландском ед. ч. |
 | de instapkaart | — | посадочный талон | noun | les-29 | Мн. ч.: de instapkaarten; в источнике уточнение vliegtuig. |
 | het paspoort | — | паспорт | noun | les-29 | Мн. ч.: de paspoorten. |
@@ -1571,7 +1571,7 @@ Columns:
 | naartoe | — | туда, в том направлении | adverb | les-29, les-33, les-35 | Daar moet je met de boot naartoe. |
 | de hoofdstad | — | столица | noun | les-29 | Мн. ч.: de hoofdsteden. |
 | als | — | если; когда (условие или повторение) | conjunction | les-29, les-30, les-31, les-35 | В придаточном глаголы в конце; Als ik tijd heb, lees ik. |
-| geboren worden | — | рождаться | verb phrase | les-29, les-40 | werd / werden geboren; is / zijn geboren. Не путать с bevallen — рожать. |
+| geboren worden | — | рождаться | verb phrase | les-29, les-40, les-41 | werd / werden geboren; is / zijn geboren. Не путать с bevallen — рожать. |
 | de grammatica | — | грамматика | noun | les-29, les-32, les-36 | Заголовок grammatica. |
 | de hoofdzin | — | главное предложение | grammar term | les-29, les-30, les-37 | Мн. ч.: de hoofdzinnen; спрягаемый глагол на второй позиции в утверждении. |
 | de bijzin | — | придаточное предложение | grammar term | les-29, les-30, les-37 | Мн. ч.: de bijzinnen; после omdat / als глаголы в конце. |
@@ -1672,7 +1672,7 @@ Columns:
 | doorwerken | — | продолжать работать | separable verb | les-31 | Ik werk door; heeft doorgewerkt. |
 | de verbinding | — | сообщение, связь, соединение | noun | les-31 | Мн. ч.: de verbindingen; een verbinding met Utrecht. |
 | vertraging hebben | — | идти с опозданием, задерживаться | phrase | les-31 | De trein heeft vertraging. |
-| de vertraging | — | задержка, опоздание | noun | les-31 | Мн. ч.: de vertragingen; tien minuten vertraging. |
+| de vertraging | — | задержка, опоздание | noun | les-31, les-41 | Мн. ч.: de vertragingen; tien minuten vertraging. |
 | de aansluiting | — | стыковка, пересадочное сообщение | noun | les-31 | Мн. ч.: de aansluitingen; de aansluiting missen. |
 | het milieu | — | окружающая среда | noun | les-31 | goed voor het milieu |
 | de paal | — | столб, стойка | noun | les-31 | Мн. ч.: de palen. |
@@ -1795,7 +1795,7 @@ Columns:
 | het sprookje | — | сказка | noun | les-33 | Мн. ч.: de sprookjes. |
 | het sprookjesbos | — | сказочный лес | noun | les-33 | Мн. ч.: de sprookjesbossen. Sprookjesbos — название части Эфтелинга. |
 | volwassen | — | взрослый | adjective | les-33 | volwassen zijn; een volwassen kind. |
-| de volwassene | — | взрослый человек | noun | les-33 | Мн. ч.: de volwassenen. |
+| de volwassene | — | взрослый человек | noun | les-33, les-41 | Мн. ч.: de volwassenen. |
 | de waterlelie | — | кувшинка | noun | les-33 | Мн. ч.: de waterlelies. |
 | afwisselend | — | попеременно | adverb | les-33 | afwisselend kort en lang — попеременно короткий и длинный. |
 | de wolf | — | волк | noun | les-33 | Мн. ч.: de wolven. |
@@ -1803,7 +1803,7 @@ Columns:
 | de paddenstoel | — | гриб | noun | les-33 | Мн. ч.: de paddenstoelen. |
 | onderdoor | — | под чем-либо, проходя снизу | adverb | les-33 | ergens onderdoor lopen; daar onderdoor lopen — проходить под этим. |
 | glazen | — | стеклянный | adjective | les-33 | een glazen kist. Прилагательное материала не получает дополнительное -e; не мн. ч. от het glas. |
-| de kist | — | ящик; гроб (в сказочном контексте) | noun | les-33 | Мн. ч.: de kisten; Sneeuwwitje in haar glazen kist. |
+| de kist | — | ящик; гроб | noun | les-33, les-41 | Мн. ч.: de kisten; в сказке: Sneeuwwitje in haar glazen kist. [les-41] Op de kist liggen bloemen. |
 | het beeld | — | образ, картина | noun | les-33 | Мн. ч.: de beelden. В конце текста — образы, сохраняющиеся в памяти. |
 | bijblijven | — | оставаться в памяти | separable verb | les-33 | blijft bij; bleef bij; is bijgebleven; Dat beeld blijft me bij. |
 | de herinnering | — | воспоминание | noun | les-33 | Мн. ч.: de herinneringen; goede herinneringen aan iets hebben. |
@@ -2037,7 +2037,7 @@ Columns:
 | zich vergissen in | — | ошибаться в чём-либо | reflexive verb | les-38, les-39 | vergiste zich · heeft zich vergist |
 | zich voorstellen | — | представляться кому-либо | reflexive separable verb | les-38, les-39 | stelde zich voor · heeft zich voorgesteld |
 | zich wassen | — | мыться | reflexive verb | les-38 | waste zich · heeft zich gewassen |
-| zich haasten | — | торопиться, спешить | reflexive verb | les-38 | haastte zich · heeft zich gehaast |
+| zich haasten | — | торопиться, спешить | reflexive verb | les-38, les-41 | haastte zich · heeft zich gehaast |
 | zich schamen voor | — | стыдиться чего-либо | reflexive verb | les-38 | schaamde zich · heeft zich geschaamd |
 | zich aankleden | — | одеваться | reflexive separable verb | les-38 | kleedde zich aan · heeft zich aangekleed |
 | zich aanpassen aan | — | приспосабливаться к чему-либо | reflexive separable verb | les-38 | paste zich aan · heeft zich aangepast |
@@ -2142,13 +2142,13 @@ Columns:
 
 | Dutch | English | Russian | Type | Lesson | Notes |
 | --- | --- | --- | --- | --- | --- |
-| jarig zijn | to have one's birthday | быть именинником; о дне, когда у человека день рождения | verb phrase | les-40 | Wanneer ben je jarig? |
-| de geboorte | birth | рождение | noun | les-40 | de geboorte van een kind |
+| jarig zijn | to have one's birthday | быть именинником; о дне, когда у человека день рождения | verb phrase | les-40, les-41 | Wanneer ben je jarig? |
+| de geboorte | birth | рождение | noun | les-40, les-41 | de geboorte van een kind |
 | de lengte | length, height | длина, рост | noun | les-40 | de lengte van de baby |
 | het gewicht | weight | вес | noun | les-40 | Wat is het gewicht van de baby? |
 | het huwelijk | marriage | брак, супружество | noun | les-40 | Мн. ч. de huwelijken |
 | afscheid nemen van | to say goodbye to | прощаться с | verb phrase | les-40 | nam afscheid; heeft afscheid genomen |
-| de begrafenis | funeral, burial | похороны | noun | les-40 | Мн. ч. de begrafenissen |
+| de begrafenis | funeral, burial | похороны | noun | les-40, les-41 | Мн. ч. de begrafenissen |
 | Sterkte! | wishing you strength | Держись! Сил вам! | phrase | les-40 | Ook: Ik wens je sterkte. |
 | Gefeliciteerd! | congratulations | Поздравляю! | phrase | les-40 | Gefeliciteerd met je nieuwe baan! |
 | Veel plezier! | have fun | Хорошо провести время! | phrase | les-40 | Перед приятным занятием |
@@ -2164,6 +2164,50 @@ Columns:
 | het rijexamen | driving test | экзамен по вождению | noun | les-40 | rijexamen doen |
 | de onvoldoende | failing grade | неудовлетворительная оценка | noun | les-40 | een onvoldoende voor een examen |
 | ontslaan | to dismiss from a job | увольнять | verb | les-40 | is ontslagen — его/её уволили |
-| de relatie | relationship | отношения, связь | noun | les-40 | De relatie is uit. — Отношения закончились. |
+| de relatie | relationship | отношения, связь | noun | les-40, les-41 | De relatie is uit. — Отношения закончились. [les-41] goede relaties met andere mensen |
 | de vrije dag | day off | выходной, отгул | noun | les-40 | een vrije dag nemen |
 | het geluk | happiness, good fortune | счастье, удача | noun | les-40 | iemand veel geluk wensen |
+
+## Les 41
+
+| Dutch | English | Russian | Type | Lesson | Notes |
+| --- | --- | --- | --- | --- | --- |
+| zich abonneren op | — | подписываться на | reflexive verb | les-41 | heeft zich geabonneerd op |
+| zich onderscheiden van | — | отличаться от, выделяться среди | reflexive verb | les-41 | onderscheidde zich · heeft zich onderscheiden |
+| zich afmelden voor | — | сообщать, что не придёшь на мероприятие | reflexive separable verb | les-41 | meldde zich af · heeft zich afgemeld |
+| zich baseren op | — | основываться на, опираться на | reflexive verb | les-41 | baseerde zich · heeft zich gebaseerd |
+| zich ontwikkelen | — | развиваться | reflexive verb | les-41 | ontwikkelde zich · heeft zich ontwikkeld |
+| zich bedenken | — | передумывать | reflexive verb | les-41 | bedacht zich · heeft zich bedacht |
+| zich realiseren | — | осознавать, отдавать себе отчёт | reflexive verb | les-41 | realiseerde zich · heeft zich gerealiseerd |
+| zich richten op | — | ориентироваться на, сосредоточиваться на | reflexive verb | les-41 | richtte zich · heeft zich gericht |
+| zich uiten | — | выражать свои мысли и чувства | reflexive verb | les-41 | uitte zich · heeft zich geuit |
+| zich uitgeven voor | — | выдавать себя за | reflexive separable verb | les-41 | gaf zich uit · heeft zich uitgegeven |
+| zich excuseren voor | — | извиняться за | reflexive verb | les-41 | excuseerde zich · heeft zich geëxcuseerd |
+| zich uitsloven voor | — | стараться изо всех сил ради кого-либо | reflexive separable verb | les-41 | sloofde zich uit · heeft zich uitgesloofd |
+| zich vastklampen aan | — | крепко держаться за, вцепляться в | reflexive separable verb | les-41 | klampte zich vast · heeft zich vastgeklampt |
+| wetenschappelijk | — | научный | adjective | les-41 | een wetenschappelijk tijdschrift |
+| de kandidaat | — | кандидат | noun | les-41 | Мн. ч. de kandidaten |
+| de ervaring | — | опыт | noun | les-41 | veel ervaring hebben |
+| wegens | — | по причине, ввиду | preposition | les-41 | wegens ziekte |
+| de vergadering | — | совещание, собрание | noun | les-41 | Мн. ч. de vergaderingen |
+| de onderzoeker | — | исследователь | noun | les-41 | Мн. ч. de onderzoekers |
+| betrouwbaar | — | надёжный, достоверный | adjective | les-41 | betrouwbare gegevens |
+| de gegevens | — | данные, сведения | noun | les-41 | Во множественном числе в этом значении. |
+| voordringen | — | лезть без очереди | separable verb | les-41 | dringt voor · drong voor · heeft voorgedrongen |
+| voorbeeldig | — | образцово, примерный | adjective/adverb | les-41 | zich voorbeeldig gedragen |
+| het kaarsje | — | свечка | noun | les-41 | Мн. ч. de kaarsjes |
+| de jarige | — | именинник, именинница | noun | les-41 | Мн. ч. de jarigen |
+| feliciteren | — | поздравлять | verb | les-41 | iemand feliciteren met iets |
+| de bruiloft | — | свадьба, свадебное торжество | noun | les-41 | Мн. ч. de bruiloften |
+| het kostuum | — | костюм | noun | les-41 | Мн. ч. de kostuums |
+| het gemeentehuis | — | ратуша, здание муниципалитета | noun | les-41 | trouwen op het gemeentehuis |
+| samenwonen | — | жить вместе | separable verb | les-41 | woonde samen · heeft samengewoond |
+| beschuit met muisjes | — | круглый сухарик с анисовым драже | phrase | les-41 | Традиционное угощение по случаю рождения ребёнка. |
+| het diploma | — | диплом, свидетельство об образовании | noun | les-41 | Мн. ч. de diploma’s |
+| de vlag | — | флаг | noun | les-41 | Мн. ч. de vlaggen |
+| de schooltas | — | школьная сумка, портфель | noun | les-41 | Мн. ч. de schooltassen |
+| de kennis | — | знакомый, знакомая | noun | les-41 | Мн. ч. de kennissen |
+| de crematie | — | кремация | noun | les-41 | Мн. ч. de crematies |
+| de begraafplaats | — | кладбище | noun | les-41 | Мн. ч. de begraafplaatsen |
+| begraven | — | хоронить | verb | les-41 | begroef · heeft begraven |
+| op het laatste moment | — | в последний момент | phrase | les-41 | zich op het laatste moment bedenken |
