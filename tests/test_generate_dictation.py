@@ -24,17 +24,17 @@ class DictationTests(unittest.TestCase):
         self.sentences = ["Vandaag leer ik Nederlands."] * 15
         self.output = self.root / "dictation"
 
-    def test_all_sizes_use_five_balanced_voices_at_normal_speed(self):
-        self.assertEqual(len(dictation.VOICES), 5)
-        self.assertIn("nl-BE-ArnaudNeural", dictation.VOICES)
-        self.assertIn("nl-BE-DenaNeural", dictation.VOICES)
+    def test_all_sizes_use_three_balanced_nl_voices_at_reduced_speed(self):
+        self.assertEqual(
+            set(dictation.VOICES), {"nl-NL-ColetteNeural", "nl-NL-FennaNeural", "nl-NL-MaartenNeural"}
+        )
         for count in range(15, 21):
             for seed in range(10):
                 plan = dictation.make_plan(self.sentences[:1] * count, seed)
                 counts = Counter(item["voice"] for item in plan["items"])
                 self.assertEqual(set(counts), set(dictation.VOICES))
                 self.assertLessEqual(max(counts.values()) - min(counts.values()), 1)
-                self.assertEqual(plan["rate"], "+0%")
+                self.assertEqual(plan["rate"], "-10%")
                 self.assertEqual(
                     [item["file"] for item in plan["items"]],
                     [f"{index:02d}.mp3" for index in range(1, count + 1)],
@@ -82,42 +82,49 @@ class DictationTests(unittest.TestCase):
         self.assertEqual(recording.read_bytes(), b"existing recording")
 
     def test_legacy_manifest_resumes_without_changing_voices_or_finished_audio(self):
-        source = SCRIPT.parents[1] / "les-34" / "dictation"
+        for lesson in ("les-34", "les-41"):
+            with self.subTest(lesson=lesson):
+                self.check_legacy_resume(lesson)
+
+    def check_legacy_resume(self, lesson):
+        source = SCRIPT.parents[1] / lesson / "dictation"
+        output = self.root / lesson
         original = (source / "manifest.json").read_bytes()
         saved = json.loads(original)
         sentences = [item["text"] for item in saved["items"]]
-        self.output.mkdir()
-        manifest = self.output / "manifest.json"
+        output.mkdir()
+        manifest = output / "manifest.json"
         manifest.write_bytes(original)
-        finished = self.output / "01.mp3"
+        finished = output / "01.mp3"
         finished.write_bytes(b"existing recording")
         timestamp = finished.stat().st_mtime_ns
-        plan = dictation.prepare_plan(sentences, self.output, None, False)
+        plan = dictation.prepare_plan(sentences, output, None, False)
         self.assertEqual(plan, saved)
 
-        async def working_service(text, voice, target):
+        async def working_service(text, voice, rate, target):
             target.write_bytes(b"finished audio")
 
         with contextlib.redirect_stdout(io.StringIO()):
             with patch.object(dictation, "synthesize", side_effect=working_service) as service:
-                asyncio.run(dictation.generate(plan, self.output))
+                asyncio.run(dictation.generate(plan, output))
         self.assertEqual(
-            [call.args[1] for call in service.call_args_list],
-            [item["voice"] for item in saved["items"][1:]],
+            [call.args[1:3] for call in service.call_args_list],
+            [(item["voice"], "+0%") for item in saved["items"][1:]],
         )
         self.assertEqual(finished.read_bytes(), b"existing recording")
         self.assertEqual(finished.stat().st_mtime_ns, timestamp)
         changed = sentences.copy()
         changed[0] = "Een andere zin."
         with self.assertRaises(ValueError):
-            dictation.prepare_plan(changed, self.output, None, False)
+            dictation.prepare_plan(changed, output, None, False)
         self.assertEqual(manifest.read_bytes(), original)
 
     def test_network_failure_cleanup_and_resume_keep_finished_audio(self):
         plan = dictation.prepare_plan(self.sentences, self.output, 42, False)
         calls = []
 
-        async def failing_service(text, voice, target):
+        async def failing_service(text, voice, rate, target):
+            self.assertEqual(rate, "-10%")
             calls.append(voice)
             target.write_bytes(b"partial audio")
             if len(calls) > 1:
@@ -137,7 +144,7 @@ class DictationTests(unittest.TestCase):
         resumed = dictation.prepare_plan(self.sentences, self.output, None, False)
         self.assertEqual(resumed, plan)
 
-        async def working_service(text, voice, target):
+        async def working_service(text, voice, rate, target):
             target.write_bytes(b"finished audio")
 
         with contextlib.redirect_stdout(io.StringIO()):

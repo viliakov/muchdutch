@@ -15,13 +15,13 @@ from pathlib import Path
 from typing import Optional
 
 
-LEGACY_VOICES = (
+VOICES = (
     "nl-NL-ColetteNeural",
     "nl-NL-FennaNeural",
     "nl-NL-MaartenNeural",
 )
-VOICES = LEGACY_VOICES + ("nl-BE-ArnaudNeural", "nl-BE-DenaNeural")
-RATE = "+0%"
+LEGACY_FIVE_VOICES = VOICES + ("nl-BE-ArnaudNeural", "nl-BE-DenaNeural")
+RATE = "-10%"
 
 
 def read_sentences(source: Path) -> list[str]:
@@ -37,7 +37,9 @@ def read_sentences(source: Path) -> list[str]:
     return sentences
 
 
-def make_plan(sentences: list[str], seed: int, voice_pool: tuple[str, ...] = VOICES) -> dict:
+def make_plan(
+    sentences: list[str], seed: int, voice_pool: tuple[str, ...] = VOICES, rate: str = RATE
+) -> dict:
     rng = random.Random(seed)
     # Randomize which voices get the extra slots as well as sentence order.
     voices = list(voice_pool)
@@ -48,7 +50,7 @@ def make_plan(sentences: list[str], seed: int, voice_pool: tuple[str, ...] = VOI
         "schema_version": 1,
         "engine": "edge-tts",
         "engine_version": "7.3.1",
-        "rate": RATE,
+        "rate": rate,
         "seed": seed,
         "items": [
             {"number": index, "text": text, "voice": voice, "file": f"{index:02d}.mp3"}
@@ -67,16 +69,14 @@ def prepare_plan(
             raise ValueError(f"Некорректный manifest: {manifest}")
         if seed is not None and seed != saved["seed"]:
             raise ValueError("Для другого seed укажите новую папку через --output.")
-        plan = make_plan(sentences, saved["seed"])
-        # Existing three-voice sets must retain their original assignments.
-        if saved != plan:
-            plan = make_plan(sentences, saved["seed"], LEGACY_VOICES)
-        if saved != plan:
-            raise ValueError(
-                "Текст или настройки отличаются от сохранённого набора. "
-                "Используйте новый файл диктанта или новую папку через --output."
-            )
-        return plan
+        # Match the saved set against the current and historical recording settings.
+        for voices, rate in ((VOICES, RATE), (VOICES, "+0%"), (LEGACY_FIVE_VOICES, "+0%")):
+            if saved == make_plan(sentences, saved["seed"], voices, rate):
+                return saved
+        raise ValueError(
+            "Текст или настройки отличаются от сохранённого набора. "
+            "Используйте новый файл диктанта или новую папку через --output."
+        )
 
     if output.exists() and any(output.iterdir()):
         raise ValueError(f"Папка {output} не пуста и не содержит manifest.json.")
@@ -101,19 +101,19 @@ def prepare_plan(
     return plan
 
 
-async def synthesize(text: str, voice: str, target: Path) -> None:
+async def synthesize(text: str, voice: str, rate: str, target: Path) -> None:
     import edge_tts
 
-    await edge_tts.Communicate(text, voice, rate=RATE).save(str(target))
+    await edge_tts.Communicate(text, voice, rate=rate).save(str(target))
 
 
-async def save_item(item: dict, output: Path) -> None:
+async def save_item(item: dict, rate: str, output: Path) -> None:
     target = output / item["file"]
     for attempt in range(3):
         with tempfile.NamedTemporaryFile(dir=output, suffix=".mp3.part", delete=False) as temporary:
             temp_path = Path(temporary.name)
         try:
-            await synthesize(item["text"], item["voice"], temp_path)
+            await synthesize(item["text"], item["voice"], rate, temp_path)
             if temp_path.stat().st_size == 0:
                 raise RuntimeError("Сервис вернул пустую запись.")
             temp_path.replace(target)
@@ -136,7 +136,7 @@ async def generate(plan: dict, output: Path) -> None:
         if target.is_file() and target.stat().st_size > 0:
             status = "уже готово"
         else:
-            await save_item(item, output)
+            await save_item(item, plan["rate"], output)
             status = "сохранено"
         print(
             f"{item['number']:02d}/{len(plan['items'])}: {item['voice']} — {status}",
@@ -146,7 +146,7 @@ async def generate(plan: dict, output: Path) -> None:
 
 def main() -> int:
     parser = argparse.ArgumentParser(
-        description="Озвучить 15–20 нидерландских предложений пятью случайными голосами."
+        description="Озвучить 15–20 предложений тремя нидерландскими голосами со скоростью 90%."
     )
     parser.add_argument("source", type=Path, help="UTF-8 файл, одно предложение на строку")
     parser.add_argument("--output", type=Path, help="Папка MP3 (по умолчанию имя файла без .txt)")
