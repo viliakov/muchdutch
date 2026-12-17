@@ -220,23 +220,23 @@
 
 ## 8. Личные, объектные и притяжательные местоимения
 
-Вставьте местоимение по русской подсказке. В № 1–10 используйте полные формы для нескольких людей.
+Вставьте подходящее местоимение по смыслу. В № 1–10 используйте полные формы для нескольких людей.
 
-1. Их. De klanten staan bij de deur. De baas ziet ___.
-2. Им. De collega’s hebben iets gevraagd. Ik geef ___ antwoord.
-3. С ними. De buren knappen de kamer op. Wij werken met ___.
-4. Их. Twee verkopers komen met de bus. ___ winkel gaat om negen uur open.
-5. Их. De gasten zijn aangekomen. Wie haalt ___ op?
-6. Им. Mijn zussen hebben het koud. Ik geef ___ een trui.
-7. Для них. De kinderen zijn morgen jarig. Dit cadeau is voor ___.
-8. Их. De onderzoekers zijn bij ons. ___ vergadering begint zo.
-9. На них. De klanten zijn laat. We wachten op ___.
-10. Им. De jongens zoeken een jas. De verkoper laat ___ een jas zien.
-11. Моя. ___ fiets staat bij de bushalte.
-12. Твои. Waar liggen ___ kleren?
-13. Нас. De nieuwe collega stelt zich aan ___ voor.
-14. Его. Iza helpt haar broer. Ze repareert ___ fiets.
-15. Её. De baas belt Iza. Hij wil ___ morgen spreken.
+1. De klanten staan bij de deur. De baas ziet ___.
+2. De collega’s hebben iets gevraagd. Ik geef ___ antwoord.
+3. De buren knappen de kamer op. Wij werken met ___.
+4. Twee verkopers komen met de bus. ___ winkel gaat om negen uur open.
+5. De gasten zijn aangekomen. Wie haalt ___ op?
+6. Mijn zussen hebben het koud. Ik geef ___ een trui.
+7. De kinderen zijn morgen jarig. Dit cadeau is voor ___.
+8. De onderzoekers zijn bij ons. ___ vergadering begint zo.
+9. De klanten zijn laat. We wachten op ___.
+10. De jongens zoeken een jas. De verkoper laat ___ een jas zien.
+11. Ik heb een fiets. ___ fiets staat bij de bushalte.
+12. Jij wilt je aankleden. Waar liggen ___ kleren?
+13. Wij ontmoeten de nieuwe collega voor het eerst. Hij stelt zich aan ___ voor.
+14. Iza helpt haar broer. Ze repareert ___ fiets.
+15. De baas belt Iza. Hij wil ___ morgen spreken.
 
 ## 9. Множественное число
 
