@@ -135,6 +135,12 @@ Use 15–20 items per section unless a different count is given below. Use the o
 
 The standard set has no standalone article or comparative/superlative section. Articles are still chosen independently in translation, and previously learned forms can appear naturally elsewhere. For possessive pronouns in written keys, include full and reduced forms where both fit (`jouw/je`, `mijn/m’n`, `zijn/z’n`). Use the full form alone when emphasis requires it.
 
+### Adjectives in recurring practice
+
+- Regularly reuse a varied selection of previously learned adjectives from `WORDS.md` in sentence-based exercises and dictation. Aim for adjectives in roughly one third of the sentence-production items across a full homework set, distributed across multiple sections.
+- Once adjective inflection has been taught, mix predicative forms (`De trui is warm.`) with attributive forms for `de` and `het` nouns, definite and indefinite singular nouns, and plurals (`een warme trui`, `het warme huis`, `een warm huis`, `warme truien`). Include spelling changes and comparative or superlative forms when they have been taught and fit the sentence naturally.
+- In translation, let the learner choose the adjective and its ending independently, subject to the unfamiliar-vocabulary rules. Check adjective variety and forms when reviewing each new set.
+
 ### Unfamiliar vocabulary
 
 Check the words and meanings needed for each prompt and answer against the current source, earlier lesson material and dated dictionary entries. An inflected form can be familiar, and an old word can have a new meaning. A dictionary entry added during generation alone does not establish that the learner studied it. Prefer familiar wording. For unfamiliar vocabulary that is needed, highlight the affected word in bold in each prompt and give a Russian-labelled hint with the Dutch dictionary form and Russian meaning. Keep the noun article, tested form and full answer for the key. For dictation, put a short glossary before the recordings and keep the transcripts in the key.
@@ -195,6 +201,11 @@ If the task requires a particular Dutch form, name it (for example, «Испол
 - When a Russian translation prompt targets informal plural `jullie`, make the group explicit, for example «Куда вы все едете?». When targeting polite `u`, identify polite address to one person in the context or a brief Russian note. Capitalization alone, especially at the start of a sentence, does not disambiguate the addressee.
 - If a prompt leaves «вы» ambiguous, accept both `u` and `jullie` with their matching verb forms; do not treat the key's choice as the only correct answer.
 - Distinguish questions about whether someone asks something from reports of their question: «Спрашивает ли она, есть ли у нас время?» → `Vraagt ze of we tijd hebben?`; «Она спрашивает, есть ли у нас время.» → `Ze vraagt of we tijd hebben.` Use explicit Russian wording when the exercise tests this distinction.
+
+### `Iedereen` in Russian-to-Dutch translation
+
+- When the intended Dutch pronoun is `iedereen`, use «каждый» or «каждая» as appropriate in the Russian prompt, with singular agreement. For example, «Каждый знает ответ.» → `Iedereen weet het antwoord.`
+- Use wording with «все» for contexts that naturally practise other learned constructions such as `allemaal` or `alle` with a plural noun. Where «каждый» modifies a noun, use an appropriate learned determiner such as `elk` or `elke`. Accept equivalent translations that preserve the intended meaning and use correct agreement.
 
 ### Independent article choice in translation exercises
 
