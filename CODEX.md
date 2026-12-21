@@ -12,14 +12,14 @@ Turn each lesson screenshot or Miro board into:
 
 1. a clear lesson summary,
 2. cumulative vocabulary entries,
-3. homework, including a listening dictation with AI-generated audio, generated immediately without a separate request.
+3. written homework and a separate answer key, generated immediately without a separate request.
 
 ## Directory Rules
 
 - Use lesson folders named `les-XX`.
 - Store lesson summaries in `les-XX/README.md`.
-- The first generated homework set is `les-XX/homework.md`, with a separate `homework_answers.md`. Use `dictation.txt` and `dictation/` for its transcript and audio.
-- When another set is requested, preserve existing work, including learner answers. Allocate the next available set number across exercises, keys and dictations: `homework_2.md`, `homework_2_answers.md`, `dictation_2.txt`, `dictation_2/`, and so on. A correction to an existing set stays in its original files.
+- The first generated homework set is `les-XX/homework.md`, with a separate `homework_answers.md`.
+- When another set is requested, preserve existing work, including learner answers. Allocate the next available set number across the worksheets and keys (`homework_2.md`, `homework_2_answers.md`, and so on). A correction to an existing set stays in its original files.
 - Some older lessons have `source_exercises.md`, an archive of exercises from the board. Preserve these files. New lessons use the homework files above.
 - Keep vocabulary in the single cumulative file `WORDS.md`.
 - Do not create separate per-lesson word-bank files unless the user explicitly asks.
@@ -102,7 +102,7 @@ When adding to `WORDS.md`:
 
 ## Homework format
 
-Use this section as the complete template for each new set, including sets requested separately. The user may request a shorter set or a narrower topic. Base the content on the lesson source, the summary and material learned by that point. Use earlier lessons as evidence of what has been taught. When creating practice for an earlier stage, omit constructions that have not yet been taught.
+Use this section as the complete template for each new set, including sets requested separately. Generate written practice only. Omit listening dictation, transcripts and audio files. The user may request a shorter set or a narrower topic. Base the content on the lesson source, the summary and material learned by that point. Use earlier lessons as evidence of what has been taught. When creating practice for an earlier stage, omit constructions that have not yet been taught.
 
 Write learner-facing headings, instructions, cues and explanations in Russian, and target forms and answers in Dutch. Use Russian-to-Dutch translation for sentence production. Include an English-to-Dutch section only on explicit request; its sentences must differ in meaning from those in the Russian section. Target A2 with familiar words and sentence patterns. When practising inversion after an initial adverbial, prefer a simple verb–subject sequence unless the exercise specifically practises another construction. Mix current and previously taught vocabulary across the set and provide a numbered answer for each item and sub-item. Use closed tasks that the learner can check independently.
 
@@ -113,7 +113,10 @@ Use 15–20 items per section unless a different count is given below. Use the o
 1. **New words in context.** Give a Russian cue and a Dutch sentence with one or more gaps. Test new words, expressions and new meanings from this lesson. Use as many items as needed for coverage.
 2. **All target vocabulary.** Test the full set of target words, expressions and meanings in recall or translation, including previously known words practised in the source. Use as many items as necessary. Each target must also occur in a learner task elsewhere in the set, in a different context. Inflected forms count when they practise the intended meaning. An entry in a heading, hint, word list or key alone does not count. Verify both numbered occurrences for each target before delivery and keep that coverage map out of the learner files.
 3. **Russian-to-Dutch translation.** Give 10–15 sentences using the lesson grammar and vocabulary.
-4. **Purpose and evaluation with `om … te`.** Mix statements, yes/no and question-word questions, present, past and future contexts where natural. Practise negation in either clause, evaluation (`Het is leuk om …`, `Ik vind het leuk om …`), separable verbs (`op te staan`) and familiar modals with a bare infinitive.
+4. **Infinitives with and without `om` and `te`.** Mix statements, yes/no and question-word questions, present, past and future contexts where natural. Practise purpose, negation in either clause, evaluation (`Het is leuk om …`, `Ik vind het leuk om …`), separable verbs (`op te staan`) and familiar modals with a bare infinitive. From lesson 43 onward, include the following distinctions in this exercise:
+   - Use `om … te` for purpose with the same actor and for degree or quantity (`te koud`, `oud genoeg`, `te veel`, `te weinig`, `genoeg tijd`).
+   - Practise optional `om` with nouns such as `de poging`, with `van plan zijn` and with evaluative adjectives. Accept both natural variants in the key. Contrast `zin hebben om … te` with `zin hebben in` + noun.
+   - Mix verbs followed by `te` (e.g. `proberen`, `hopen`, `lijken`), `er is veel/niets te doen` and bare infinitives (e.g. `komen eten`, `kunnen aanvragen`). Include separable verbs and distinguish the particle in `met geld om te gaan` from the conjunction of purpose.
 5. **Negation.** Practise `niet`, `geen` and learned negative adverbs.
 6. **Questions.** Mix yes/no and question-word questions. Occasionally include a destination question with `naartoe`, leaving the Dutch wording to the learner.
 7. **Reflexive verbs and pronouns.** Practise choosing the reflexive verb and matching the pronoun to the subject in Russian-to-Dutch sentences. Choose verbs from the cumulative `WORDS.md` entries learned by the target lesson.
@@ -131,13 +134,18 @@ Use 15–20 items per section unless a different count is given below. Use the o
     - `kunnen`: two sentences about ability. `moeten`: one about necessity. `willen`: one about desire.
     - Within those totals, use past-tense modal constructions in 3–4 sentences altogether. Include both imperfectum and perfectum, choosing verbs and contexts where each tense is natural. Specify the intended tense for those items in Russian.
 12. **Strong and irregular verbs.** Practise the taught verbs in new situations, including imperfectum and perfectum. Specify the tense while leaving the lexical verb to the learner.
-13. **Listening dictation.** Use the recording and transcript requirements below.
 
 The standard set has no standalone article or comparative/superlative section. Articles are still chosen independently in translation, and previously learned forms can appear naturally elsewhere. For possessive pronouns in written keys, include full and reduced forms where both fit (`jouw/je`, `mijn/m’n`, `zijn/z’n`). Use the full form alone when emphasis requires it.
 
+### Adjectives in recurring practice
+
+- Regularly reuse a varied selection of previously learned adjectives from `WORDS.md` in sentence-based exercises. Aim for adjectives in roughly one third of the sentence-production items across a full homework set, distributed across multiple sections.
+- Once adjective inflection has been taught, mix predicative forms (`De trui is warm.`) with attributive forms for `de` and `het` nouns, definite and indefinite singular nouns, and plurals (`een warme trui`, `het warme huis`, `een warm huis`, `warme truien`). Include spelling changes and comparative or superlative forms when they have been taught and fit the sentence naturally.
+- In translation, let the learner choose the adjective and its ending independently, subject to the unfamiliar-vocabulary rules. Check adjective variety and forms when reviewing each new set.
+
 ### Unfamiliar vocabulary
 
-Check the words and meanings needed for each prompt and answer against the current source, earlier lesson material and dated dictionary entries. An inflected form can be familiar, and an old word can have a new meaning. A dictionary entry added during generation alone does not establish that the learner studied it. Prefer familiar wording. For unfamiliar vocabulary that is needed, highlight the affected word in bold in each prompt and give a Russian-labelled hint with the Dutch dictionary form and Russian meaning. Keep the noun article, tested form and full answer for the key. For dictation, put a short glossary before the recordings and keep the transcripts in the key.
+Check the words and meanings needed for each prompt and answer against the current source, earlier lesson material and dated dictionary entries. An inflected form can be familiar, and an old word can have a new meaning. A dictionary entry added during generation alone does not establish that the learner studied it. Prefer familiar wording. For unfamiliar vocabulary that is needed, highlight the affected word in bold in each prompt and give a Russian-labelled hint with the Dutch dictionary form and Russian meaning. Keep the noun article, tested form and full answer for the key.
 
 ### Tense instructions in written practice
 
@@ -150,25 +158,6 @@ If the task requires a particular Dutch form, name it (for example, «Испол
 - In reflexive-pronoun and strong/irregular-verb translation exercises, let the learner choose the verb independently. Do not append routine Dutch infinitive hints such as `(zich wassen)` or `Beginnen; perfectum`. Give infinitive hints only when needed under the unfamiliar-vocabulary or ambiguous-verb rules. Follow the tense instructions above.
 - Use `dus` as a coordinating conjunction with subject–finite verb order, as taught: `Ik ben moe, dus ik blijf thuis.` Reserve connective-adverb inversion for when the learner has studied it.
 - Use the taught `om … te` and `hoeven … te` patterns. Reserve other infinitive constructions with `te` and advanced infinitive combinations for lessons where they have been taught.
-
-### Listening dictation
-
-- Generate 15–20 new Dutch sentences using the current lesson and material already learned up to that lesson. Mix current and earlier vocabulary from `WORDS.md`. Do not copy sentences from the other exercises or introduce later grammar to fill the quota.
-- Plan coverage of known tenses, learned conjunctions (explicitly including `omdat` and `als` once covered), separable verbs, reflexive pronouns, possessive pronouns, and cardinal and ordinal numbers. Treat individual learned tenses, conjunctions, and constructions as coverage targets; include every applicable family when the available slots allow it. Combine targets naturally in a sentence without making it needlessly difficult.
-- If the coverage targets exceed the chosen 15–20 sentence slots, randomly sample targets without replacement rather than increasing the dictation length or always selecting the same subset. Use an actual random draw (for example Python's `random.sample`) and record the selected targets in a short coverage note in the answer key. Across new sets, make fresh random selections. This does not override the learned-material boundary.
-- Review Dutch word order, auxiliary choice, separable verb forms, pronouns, articles, and number spelling before synthesis. Write numbers in words in the source so the exact spoken wording is unambiguous. Choose one spoken form of a possessive pronoun per recording; show that exact form in the transcript, without slash alternatives in the synthesis input.
-- In the homework exercise, write Russian instructions to listen and transcribe each numbered recording. Link `dictation/01.mp3`, `dictation/02.mp3`, etc.; keep Dutch transcripts and translations out of the prompts and filenames. Give the exact numbered transcript in the separate answer key. The source file and manifest are generation/answer materials, not learner prompts.
-- Save the reviewed transcript as UTF-8 `dictation.txt`, with one Dutch sentence per nonempty line, no heading, numbering, translations, or comments. Line order, audio numbering, and answer-key numbering must match exactly.
-- Generate the recordings with the repository script, using mise from `PATH`:
-
-  ```bash
-  mise exec uv@0.13.5 -- uv run --script scripts/generate_dictation.py les-XX/dictation.txt
-  ```
-
-- Use 90% of normal speed (`-10%`). For each sentence, use one randomly assigned voice from `nl-NL-ColetteNeural`, `nl-NL-FennaNeural`, and `nl-NL-MaartenNeural`. Keep that voice throughout the sentence. Use all three in each new dictation, with counts differing by at most one. Existing dictations resume with their saved voices and rate. The script shuffles a balanced voice pool and saves the assignments in `dictation/manifest.json`; resuming an existing set retains those assignments.
-- The script creates one MP3 per sentence and resumes missing recordings. Do not replace an existing set merely to randomize its voices again. For a revised transcript, use a new matching source/output name. Never overwrite completed homework or unrelated audio.
-- Run synthesis as part of generating the homework, and check that every linked MP3 exists and is nonempty. If the service is unavailable, retain the transcript and keys, explicitly report which recordings are missing, and do not claim the dictation audio is complete. A dry run is only a plan, not successful audio generation.
-- This adds generated listening practice; it does not imply that source screenshots contained audio. Do not rewrite historical lessons just to add dictations unless requested. Repository Markdown audio links are not embedded players; do not claim GitHub Pages playback is available unless a site was actually configured and published.
 
 ### Initial adverbials in Russian-to-Dutch translation
 
@@ -195,6 +184,11 @@ If the task requires a particular Dutch form, name it (for example, «Испол
 - When a Russian translation prompt targets informal plural `jullie`, make the group explicit, for example «Куда вы все едете?». When targeting polite `u`, identify polite address to one person in the context or a brief Russian note. Capitalization alone, especially at the start of a sentence, does not disambiguate the addressee.
 - If a prompt leaves «вы» ambiguous, accept both `u` and `jullie` with their matching verb forms; do not treat the key's choice as the only correct answer.
 - Distinguish questions about whether someone asks something from reports of their question: «Спрашивает ли она, есть ли у нас время?» → `Vraagt ze of we tijd hebben?`; «Она спрашивает, есть ли у нас время.» → `Ze vraagt of we tijd hebben.` Use explicit Russian wording when the exercise tests this distinction.
+
+### `Iedereen` in Russian-to-Dutch translation
+
+- When the intended Dutch pronoun is `iedereen`, use «каждый» or «каждая» as appropriate in the Russian prompt, with singular agreement. For example, «Каждый знает ответ.» → `Iedereen weet het antwoord.`
+- Use wording with «все» for contexts that naturally practise other learned constructions such as `allemaal` or `alle` with a plural noun. Where «каждый» modifies a noun, use an appropriate learned determiner such as `elk` or `elke`. Accept equivalent translations that preserve the intended meaning and use correct agreement.
 
 ### Independent article choice in translation exercises
 
