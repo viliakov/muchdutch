@@ -166,7 +166,7 @@ Columns:
 | of | or | или | conjunction | les-04, les-10, les-35 | [les-04] `koffie of thee` [les-10] also appeared in les-04 |
 | voor | for | для | preposition | les-04 | `voor Ton` |
 | zitten | to sit | сидеть | verb | les-04, les-38 | dialogue: people sit in the kitchen |
-| nemen | to take | брать | verb | les-04, les-27, les-36, les-37 | drink/choice context Повторение les-27: nam / namen; heeft genomen. |
+| nemen | to take | брать | verb | les-04, les-27, les-36, les-37, les-43 | drink/choice context Повторение les-27: nam / namen; heeft genomen. [les-43] een abonnement nemen — оформить подписку |
 | typen | to type | печатать | verb | les-04 | present tense practice |
 | begrijpen | to understand | понимать | verb | les-04, les-30 | present tense practice [les-30] begreep / begrepen; heeft begrepen. |
 | werken | to work | работать | verb | les-04 | question practice |
@@ -277,13 +277,13 @@ Columns:
 | ver weg | far away | далеко | phrase | les-06 | demonstratives |
 | wonen | to live | жить | verb | les-06, les-24 | present tense Perfectum: heeft gewoond; продолжающееся действие: Ik woon al vier jaar in Amsterdam. |
 | spreken | to speak | говорить | verb | les-06, les-36, les-37 | present tense [les-36] Sprak / spraken; heeft gesproken. [les-37] met iemand spreken |
-| gaan | to go | идти, ехать | verb | les-06, les-28, les-29, les-39 | present tense [les-28] ging / gingen; is gegaan. Wij zijn naar de markt gegaan. [les-39] ging / gingen · gegaan |
+| gaan | to go | идти, ехать | verb | les-06, les-28, les-29, les-39, les-43 | present tense [les-28] ging / gingen; is gegaan. Wij zijn naar de markt gegaan. [les-39] ging / gingen · gegaan |
 | luisteren | to listen | слушать | verb | les-06, les-24 | present tense Perfectum: heeft geluisterd. |
 | schrijven | to write | писать | verb | les-06, les-30 | present tense [les-30] schreef / schreven; heeft geschreven. |
 | lezen | to read | читать | verb | les-06, les-38 | present tense |
 | maken | to make, to do | делать | verb | les-06 | exercises/tasks |
 | beantwoorden | to answer | отвечать | verb | les-06, les-40, les-42 | questions |
-| leren | to learn | учить, изучать | verb | les-06 | course context |
+| leren | to learn | учить, изучать | verb | les-06, les-43 | course context [les-43] leren autorijden |
 | zeggen | to say | сказать | verb | les-06, les-24, les-27, les-39 | useful for dialogues Perfectum: heeft gezegd. Повторение les-27: zei / zeiden; heeft gezegd. [les-39] zei / zeiden · gezegd |
 | groot | big, tall | большой, высокий | adjective | les-06, les-18 | attributive `grote` |
 | klein | small | маленький | adjective | les-06 | adjective practice |
@@ -308,21 +308,21 @@ Columns:
 | thuis werken | to work at home | работать дома | verb phrase | les-07 | agenda activity |
 | kinderen naar school brengen | to bring children to school | отвезти детей в школу | verb phrase | les-07 | agenda activity |
 | kinderen van school ophalen | to pick children up from school | забрать детей из школы | verb phrase | les-07 | agenda activity |
-| naar de gym gaan | to go to the gym | идти в спортзал | verb phrase | les-07 | agenda activity |
-| boodschappen doen | to do groceries; to do the groceries | делать покупки | verb phrase | les-07, les-13 | [les-07] agenda activity [les-13] also in les-07 |
+| naar de gym gaan | to go to the gym | идти в спортзал | verb phrase | les-07, les-43 | agenda activity |
+| boodschappen doen | to do groceries; to do the groceries | делать покупки | verb phrase | les-07, les-13, les-43 | [les-07] agenda activity [les-13] also in les-07 |
 | in het park wandelen | to walk in the park | гулять в парке | verb phrase | les-07 | agenda activity |
 | een afspraak hebben | to have an appointment | иметь встречу | verb phrase | les-07 | agenda activity |
 | schoonmaken | to clean | убираться, чистить | verb | les-07, les-21 | separable: `ik maak ... schoon` |
 | een boek lezen | to read a book | читать книгу | verb phrase | les-07 | agenda activity |
-| naar een film kijken | to watch a film | смотреть фильм | verb phrase | les-07 | agenda activity |
+| naar een film kijken | to watch a film | смотреть фильм | verb phrase | les-07, les-43 | agenda activity |
 | nieuws lezen | to read news | читать новости | verb phrase | les-07 | agenda activity |
 | op het internet surfen | to surf the internet | сидеть в интернете | verb phrase | les-07 | agenda activity |
-| komen | to come | приходить | verb | les-07, les-27, les-28, les-29, les-39 | present tense review Повторение les-27: kwam / kwamen; is gekomen. [les-28] kwam / kwamen; is gekomen. De docent is vroeg gekomen. [les-39] kwam / kwamen · gekomen |
+| komen | to come | приходить | verb | les-07, les-27, les-28, les-29, les-39, les-43 | present tense review Повторение les-27: kwam / kwamen; is gekomen. [les-28] kwam / kwamen; is gekomen. De docent is vroeg gekomen. [les-39] kwam / kwamen · gekomen [les-43] komen eten — прийти поесть |
 | doen | to do | делать | verb | les-07, les-27, les-39 | present tense review Повторение les-27: deed / deden; heeft gedaan. [les-39] deed / deden · gedaan |
 | reizen | to travel | путешествовать, ехать | verb | les-07, les-24, les-25 | used with gaan + infinitief Perfectum: is naar Japan gereisd; z в инфинитиве → -d. Imperfectum: reisde / reisden; учитываем z инфинитива. |
 | sporten | to exercise, play sports | заниматься спортом | verb | les-07 | used with gaan + infinitief |
 | repareren | to repair | ремонтировать | verb | les-07, les-32, les-42 | agenda/home task |
-| helpen | to help | помогать | verb | les-07 | agenda/home task |
+| helpen | to help | помогать | verb | les-07, les-43 | agenda/home task |
 | brengen | to bring | приносить, доставлять | verb | les-07, les-20, les-39 | `De bezorger brengt de spullen thuis.` [les-39] bracht / brachten · gebracht |
 | ophalen | to pick up | забирать | verb | les-07, les-20 | separable: `ik haal ... op`; infinitive after modal verb |
 | altijd | always | всегда | frequency adverb | les-07 | frequency |
@@ -364,7 +364,7 @@ Columns:
 | het balkon | balcony | балкон | noun | les-08 | house part |
 | de woonkamer | living room | гостиная | noun | les-08 | room |
 | de slaapkamer | bedroom | спальня | noun | les-08 | room |
-| de badkamer | bathroom | ванная | noun | les-08 | room |
+| de badkamer | bathroom | ванная | noun | les-08, les-43 | room |
 | de wc | toilet | туалет | noun | les-08 | room |
 | de gang | hallway | коридор | noun | les-08 | room/place |
 | de zolder | attic | чердак | noun | les-08 | room/place |
@@ -380,7 +380,7 @@ Columns:
 | beneden | downstairs, below | внизу | adverb | les-08 | location |
 | de buurman | male neighbor | сосед | noun | les-08 | listening vocabulary |
 | de buurvrouw | female neighbor | соседка | noun | les-08, les-37, les-39 | listening vocabulary |
-| de buren | neighbors | соседи | noun | les-08 | listening vocabulary |
+| de buren | neighbors | соседи | noun | les-08, les-43 | listening vocabulary |
 | de straat | street | улица | noun | les-08 | listening vocabulary |
 | voorstellen | to introduce | представлять | verb | les-08 | listening vocabulary |
 | alleen | alone | один, одна | adverb | les-08 | listening vocabulary |
@@ -390,7 +390,7 @@ Columns:
 
 | Dutch | English | Russian | Type | Lesson | Notes |
 | --- | --- | --- | --- | --- | --- |
-| willen | to want | хотеть | verb | les-09 | modal verb; sing. `wil`, plural `willen` |
+| willen | to want | хотеть | verb | les-09, les-43 | modal verb; sing. `wil`, plural `willen` |
 | wil | want, wants | хочу, хочешь, хочет | verb form | les-09 | singular form of `willen` (ik/jij/hij/zij/u) |
 | wilt | want | хотите, хочешь | verb form | les-09 | alternative form with `jij`/`u` |
 | willen (plural form) | want | хотим, хотите, хотят | verb form | les-09 | wij/jullie/zij willen |
@@ -445,16 +445,16 @@ Columns:
 | moeten | must, to have to | надо, должен | verb | les-10 | modal; sing. `moet`, plural `moeten` |
 | moet | must, has to | надо, должен | verb form | les-10 | singular form of `moeten` |
 | moeten (plural form) | must, have to | должны | verb form | les-10 | wij/jullie/zij moeten |
-| hoeven | to need to | быть нужным | verb | les-10, les-34, les-37 | negative of `moeten`: `hoeft ... niet` [les-34] ik hoef; jij/hij/u hoeft; wij/jullie/zij hoeven; hoeft niet te werken; hoeft geen kaartje te kopen |
+| hoeven | to need to | быть нужным | verb | les-10, les-34, les-37, les-43 | negative of `moeten`: `hoeft ... niet` [les-34] ik hoef; jij/hij/u hoeft; wij/jullie/zij hoeven; hoeft niet te werken; hoeft geen kaartje te kopen [les-43] niet met geld om te gaan |
 | hoeft niet | does not have to | не обязательно, не нужно | phrase | les-10 | `Nee, dat hoeft niet.` |
 | en | and | и, а | conjunction | les-10 | straight word order |
 | want | because, for | потому что | conjunction | les-10, les-35 | straight word order |
 | maar | but | но | conjunction | les-10, les-35 | straight word order |
 | dus | so, therefore | поэтому | conjunction | les-10 | straight word order |
-| opstaan | to get up | вставать | verb | les-10, les-28, les-29, les-42 | separable verb [les-28] stond op / stonden op; is opgestaan. Jullie zijn om zeven uur opgestaan. |
-| opruimen | to tidy up, clean up | убирать | verb | les-10 | separable verb; `de kamer opruimen` |
+| opstaan | to get up | вставать | verb | les-10, les-28, les-29, les-42, les-43 | separable verb [les-28] stond op / stonden op; is opgestaan. Jullie zijn om zeven uur opgestaan. [les-43] vroeg op te staan |
+| opruimen | to tidy up, clean up | убирать | verb | les-10, les-43 | separable verb; `de kamer opruimen` [les-43] het speelgoed op te ruimen |
 | vertrekken | to leave, depart | уходить, отправляться | verb | les-10, les-28, les-30, les-32, les-34, les-35 | `om acht uur vertrekken` [les-28] vertrok / vertrokken; is vertrokken. De trein is op tijd vertrokken. [les-34] vertrok / vertrokken; is vertrokken |
-| verhuizen | to move (house) | переезжать | verb | les-10, les-28 | housing [les-28] verhuisde / verhuisden; is verhuisd. Mijn vrienden zijn naar Leiden verhuisd. |
+| verhuizen | to move (house) | переезжать | verb | les-10, les-28, les-43 | housing [les-28] verhuisde / verhuisden; is verhuisd. Mijn vrienden zijn naar Leiden verhuisd. |
 | delen | to share | делить, делиться | verb | les-10 | `we delen een tuin` |
 | betalen | to pay | платить | verb | les-10 | `huur betalen` |
 | meenemen | to take along | брать с собой | verb | les-10, les-21, les-27, les-32, les-36, les-37 | separable: `ik neem ... mee` Повторение les-27: nam mee / namen mee; heeft meegenomen. |
@@ -463,9 +463,9 @@ Columns:
 | koken | to cook | готовить | verb | les-10 | in de keuken |
 | zetten | to put, to place | ставить | verb | les-10 | `de auto/fiets zetten` |
 | pakken | to take, to grab | брать, хватать | verb | les-10, les-24 | `de sleutel pakken` Perfectum: heeft gepakt. |
-| vinden | to find | находить | verb | les-10, les-27, les-34, les-35 | `de sleutel niet vinden` Повторение les-27: vond / vonden; heeft gevonden. Также считать: Ik vond de reis leuk. [les-34] vond / vonden; heeft gevonden |
-| vergeten | to forget | забывать | verb | les-10, les-24, les-38 | `de sleutel vergeten` Perfectum: is de sleutel vergeten; также возможно hebben. |
-| kunnen | can, to be able to | мочь; мочь, уметь | verb | les-10, les-11 | [les-10] `ik kan niet werken` [les-11] modal; sing. `kan`, jij/u also `kunt`, plural `kunnen` |
+| vinden | to find | находить | verb | les-10, les-27, les-34, les-35, les-43 | `de sleutel niet vinden` Повторение les-27: vond / vonden; heeft gevonden. Также считать: Ik vond de reis leuk. [les-34] vond / vonden; heeft gevonden [les-43] een geschikte baan vinden |
+| vergeten | to forget | забывать | verb | les-10, les-24, les-38, les-43 | `de sleutel vergeten` Perfectum: is de sleutel vergeten; также возможно hebben. [les-43] vergeten de kat eten te geven |
+| kunnen | can, to be able to | мочь; мочь, уметь | verb | les-10, les-11, les-43 | [les-10] `ik kan niet werken` [les-11] modal; sing. `kan`, jij/u also `kunt`, plural `kunnen` |
 | lachen | to laugh | смеяться | verb | les-10, les-39 | reading text [les-39] lachte / lachten · gelachen |
 | liggen | to lie, to be located | лежать; находиться, располагаться | verb | les-10, les-33, les-38 | `de sleutel ligt binnen` [les-33] Het museum ligt in Utrecht. Новое явно отмеченное значение: располагаться. |
 | de sleutel | key | ключ | noun | les-10 | keys and doors |
@@ -495,7 +495,7 @@ Columns:
 | kan | can | могу, можешь, может | verb form | les-11 | singular form of `kunnen` |
 | kunt | can | можешь, можете | verb form | les-11 | alternative form with `jij`/`u` |
 | kunnen (plural form) | can | можем, можете, могут | verb form | les-11 | wij/jullie/zij kunnen |
-| autorijden | to drive (a car) | водить машину | verb | les-11 | `Ik kan autorijden.` |
+| autorijden | to drive (a car) | водить машину | verb | les-11, les-43 | `Ik kan autorijden.` |
 | passen | to fit, to try on | подходить, примерять | verb | les-11, les-24 | `de trui past`; clothing-store use repeated in les-19 Perfectum: heeft gepast. |
 | halen | to fetch, to get | забирать, доставать | verb | les-11, les-24 | `medicijnen halen` Perfectum: heeft medicijnen gehaald. |
 | tweede | second | второй | ordinal | les-11, les-29 | 2e |
@@ -538,7 +538,7 @@ Columns:
 | de mobiele telefoon | mobile phone | мобильный телефон | noun | les-11, les-29 | object |
 | de trui | jumper, sweater | свитер | noun | les-11, les-18 | plural `de truien` |
 | de tram | tram | трамвай | noun | les-11, les-31 | transport |
-| de kat | cat | кошка | noun | les-11 | animal |
+| de kat | cat | кошка | noun | les-11, les-43 | animal [les-43] de kat eten geven — покормить кота |
 | het varken | pig | свинья | noun | les-11 | animal |
 | de hamster | hamster | хомяк | noun | les-11 | animal |
 | de schildpad | tortoise, turtle | черепаха | noun | les-11 | animal |
@@ -571,11 +571,11 @@ Columns:
 | Dutch | English | Russian | Type | Lesson | Notes |
 | --- | --- | --- | --- | --- | --- |
 | mogen | may, to be allowed to | можно, разрешено | verb | les-12 | modal; all singular `mag`, plural `mogen` |
-| eten | to eat | есть, кушать | verb | les-12, les-27, les-38 | `ik eet`, `wij eten` Повторение les-27: at / aten; heeft gegeten. |
+| eten | to eat | есть, кушать | verb | les-12, les-27, les-38, les-43 | `ik eet`, `wij eten` Повторение les-27: at / aten; heeft gegeten. |
 | het eten | the food, the meal | еда | noun | les-12 | `Het eten is klaar.` |
-| het ontbijt | breakfast | завтрак | noun | les-12, les-13 | [les-12] meal; `bij het ontbijt` [les-13] `Wat eet je graag bij het ontbijt?`; also in les-12 |
+| het ontbijt | breakfast | завтрак | noun | les-12, les-13, les-43 | [les-12] meal; `bij het ontbijt` [les-13] `Wat eet je graag bij het ontbijt?`; also in les-12 |
 | de lunch | lunch | обед | noun | les-12 | meal |
-| het avondeten | dinner, evening meal | ужин | noun | les-12 | meal |
+| het avondeten | dinner, evening meal | ужин | noun | les-12, les-43 | meal |
 | 's ochtends | in the morning | утром | time adverb | les-12 | mealtime |
 | 's middags | in the afternoon | днем | time adverb | les-12 | mealtime |
 | 's avonds | in the evening | вечером | time adverb | les-12 | mealtime |
@@ -655,9 +655,9 @@ Columns:
 | niet | not | не | negation | les-13 | negates verbs, adjectives, adverbs and definite nouns |
 | de negatie | negation | отрицание | noun | les-13 | grammar term |
 | houden van | to like, to love | любить, нравиться | verb phrase | les-13 | negated with `niet`: `Ik houd niet van brood.` |
-| leuk | nice, fun | приятный, интересный | adjective | les-13 | `Ik vind mijn werk niet leuk.` |
+| leuk | nice, fun | приятный, интересный | adjective | les-13, les-43 | `Ik vind mijn werk niet leuk.` |
 | fout | wrong, mistake | неправильный, ошибка | adjective/noun | les-13 | `is de zin goed of fout?` |
-| genoeg | enough | достаточно | quantifier/adverb | les-13 | `Hij heeft niet genoeg geld.` |
+| genoeg | enough | достаточно | quantifier/adverb | les-13, les-43 | `Hij heeft niet genoeg geld.` [les-43] groot genoeg · genoeg tijd |
 | meer | more | больше | quantity | les-13 | comparative of `veel`; repeated in les-19 |
 | minder | less, fewer | меньше | quantity | les-13 | comparative of `weinig`; repeated in les-19 |
 | dom | stupid, silly | глупый | adjective | les-13 | `Wat dom!` |
@@ -699,14 +699,14 @@ Columns:
 | de oefening | exercise | упражнение | noun | les-13 | huiswerk |
 | het ziekenhuis | hospital | больница | noun | les-13 | workplace |
 | de spaghetti | spaghetti | спагетти | noun | les-13 | food |
-| moeilijk | difficult | трудный | adjective | les-13 | `Ik vind Nederlands moeilijk.` |
+| moeilijk | difficult | трудный | adjective | les-13, les-43 | `Ik vind Nederlands moeilijk.` |
 | Spaans | Spanish | испанский язык | language | les-13 | `We spreken geen Spaans.` |
 | Delft | Delft | Делфт | place | les-13 | city |
 | de ouders | parents | родители | noun | les-13 | plural; `bij hun ouders wonen` |
 | de uitspraak | pronunciation | произношение | noun | les-13 | `mijn uitspraak is slecht` |
 | de test | test | тест | noun | les-13 | school |
-| uitdoen | to switch off, to take off | выключать, снимать | verb | les-13 | separable: `de telefoon uitdoen` |
-| de baan | job | работа | noun | les-13, les-39, les-40 | `een leuke baan` |
+| uitdoen | to switch off, to take off | выключать, снимать | verb | les-13, les-43 | separable: `de telefoon uitdoen` [les-43] de telefoon uit te doen |
+| de baan | job | работа | noun | les-13, les-39, les-40, les-43 | `een leuke baan` |
 | trouwen | to marry | жениться, выходить замуж | verb | les-13, les-28, les-37, les-40, les-41 | `Wij gaan trouwen.`; repeated in les-19 [les-28] trouwde / trouwden; is getrouwd. Mijn broer is in mei getrouwd. Здесь вступать в брак; кого-либо венчать/регистрировать: hebben. [les-37] met elkaar trouwen |
 | het trouwfeest | wedding party | свадьба | noun | les-13 | event |
 | de gast | guest | гость | noun | les-13 | plural `de gasten` |
@@ -768,7 +768,7 @@ Columns:
 | omdat | because | потому что | conjunction | les-14, les-29, les-30, les-31, les-35 | verb goes to the end: `omdat het lekker is` |
 | gezond | healthy | полезный, здоровый | adjective | les-14 | `omdat het gezond is` |
 | de energie | energy | энергия | noun | les-14 | `omdat het energie geeft` |
-| makkelijk | easy | легко | adjective | les-14 | `makkelijk mee te nemen` |
+| makkelijk | easy | легко | adjective | les-14, les-43 | `makkelijk mee te nemen` |
 | vullen | to fill, to be filling | наполнять, насыщать | verb | les-14, les-23, les-24 | `omdat het goed vult` Также: een gaatje vullen — пломбировать кариозную полость. Perfectum: heeft het gaatje gevuld. |
 | blij maken | to make happy | радовать | verb phrase | les-14 | `omdat dat me blij maakt` |
 | blij | happy, glad | радостный | adjective | les-14 | `Ik ben blij.` |
@@ -851,7 +851,7 @@ Columns:
 | de kwaliteit | quality | качество | noun | les-15 | `van goede kwaliteit` |
 | de hoek | corner | угол | noun | les-15 | `op de hoek`, `aan de kant` |
 | het humeur | mood | настроение | noun | les-15 | `een slecht humeur` |
-| vervelend | annoying, unpleasant | неприятно, досадно | adjective | les-15, les-28 | `Dat is vervelend!` [les-28] vervelender; het vervelendst. |
+| vervelend | annoying, unpleasant | неприятно, досадно | adjective | les-15, les-28, les-43 | `Dat is vervelend!` [les-28] vervelender; het vervelendst. |
 | de moraal | moral (of a story) | мораль | noun | les-15 | `de moraal van dit verhaal` |
 | de uitnodiging | invitation | приглашение | noun | les-15, les-41 | luisteren |
 | een feestje geven | to throw a party | устраивать вечеринку | phrase | les-15 | luisteren |
@@ -901,8 +901,8 @@ Columns:
 | het modale werkwoord | modal verb | модальный глагол | noun | les-15 | `zullen, willen, kunnen, mogen, moeten` |
 | de afspraak | appointment, arrangement | договорённость | noun | les-15 | functie van `zullen` |
 | verlangen | to desire, to long for | желать | verb | les-15 | betekenis van `willen` |
-| toegestaan | allowed, permitted | разрешено | adjective | les-15 | betekenis van `mogen` |
-| verboden | forbidden | запрещено | adjective | les-15 | `Hier is roken verboden.` |
+| toegestaan | allowed, permitted | разрешено | adjective | les-15, les-43 | betekenis van `mogen` |
+| verboden | forbidden | запрещено | adjective | les-15, les-43 | `Hier is roken verboden.` |
 | verplicht | obliged, compulsory | обязательный | adjective | les-15 | betekenis van `moeten` |
 | verstaan | to understand (hear) | понимать (на слух) | verb | les-15, les-39 | `Hij kan een beetje Nederlands verstaan.` [les-39] verstond / verstonden · verstaan |
 | de tandarts | dentist | стоматолог | noun | les-15 | `Ik moet naar de tandarts.` |
@@ -1050,7 +1050,7 @@ Columns:
 | de ketting | necklace, chain | цепочка, ожерелье | noun | les-18 | `om je nek` |
 | de armband | bracelet | браслет | noun | les-18 | `om je arm` |
 | de sieraden | jewellery | украшения | noun | les-18 | plural; singular `het sieraad` |
-| het adjectief | adjective | прилагательное | noun | les-18 | plural `de adjectieven` |
+| het adjectief | adjective | прилагательное | noun | les-18, les-43 | plural `de adjectieven` |
 | de korte vorm | short form | краткая форма | noun | les-18 | predicative adjective without `-e` |
 | verbogen | inflected | склоняемый, изменённый | adjective | les-18 | `de verbogen vorm` |
 | de bepaalde vorm | definite form | определённая форма | grammar phrase | les-18 | with `de`/`het` |
@@ -1129,7 +1129,7 @@ Columns:
 | gesloten | closed | закрытый | adjective | les-20, les-37 | synonym of `dicht` for a shop |
 | de openingstijden | opening hours | часы работы | plural noun | les-20 | singular `de openingstijd` |
 | de feestdag | public holiday | праздничный день | noun | les-20, les-37 | plural `de feestdagen` |
-| online | online | онлайн | adjective/adverb | les-20 | `online bestellen` |
+| online | online | онлайн | adjective/adverb | les-20, les-43 | `online bestellen` |
 | behalve | except | кроме | preposition/conjunction | les-20 | `behalve op zondag` |
 | toch | nevertheless, still | всё-таки, всё равно | adverb | les-20 | `Ik wil toch iets kopen.` |
 | de spullen | things, belongings, goods | вещи, товары | plural noun | les-20, les-37 | plural; `de spullen ophalen` |
@@ -1143,7 +1143,7 @@ Columns:
 | voorbij zijn | to be over | закончиться, пройти | verb phrase | les-20 | `De zomer is voorbij.` |
 | beleven | to experience | переживать, испытывать | verb | les-20 | `een moment nog een keer beleven` |
 | waarderen | to appreciate | ценить | verb | les-20 | `vrije tijd waarderen` |
-| de beslissing | decision | решение | noun | les-20, les-40 | plural `de beslissingen`; `een beslissing nemen` |
+| de beslissing | decision | решение | noun | les-20, les-40, les-43 | plural `de beslissingen`; `een beslissing nemen` [les-43] de beslissing om thuis te blijven |
 | het doel | goal | цель | noun | les-20 | plural `de doelen` |
 | bereiken | to achieve, reach | достигать; добираться до | verb | les-20, les-31 | `een doel bereiken` [les-31] het station bereiken — добраться до вокзала. |
 
@@ -1210,7 +1210,7 @@ Columns:
 | Je haar zit leuk! | Your hair looks nice! | У тебя классно уложены волосы! | phrase | les-21 | compliment |
 | Die kleur staat je goed. | That colour suits you. | Тебе идёт этот цвет. | phrase | les-21 | compliment |
 | Wat een mooie outfit! | What a beautiful outfit! | Какой красивый образ! | phrase | les-21 | compliment |
-| het scheidbare werkwoord | separable verb | разделяемый глагол | grammar noun | les-21, les-37 | prefix separates in a main clause |
+| het scheidbare werkwoord | separable verb | разделяемый глагол | grammar noun | les-21, les-37, les-43 | prefix separates in a main clause [les-43] scheidbare werkwoorden · op te nemen |
 | aankomen | to arrive | прибывать | separable verb | les-21, les-27, les-28, les-30, les-32 | `ik kom ... aan` Повторение les-27: kwam aan / kwamen aan; is aangekomen. [les-28] kwam aan / kwamen aan; is aangekomen. Wij zijn in Utrecht aangekomen. |
 | omdraaien | to turn over | переворачивать | separable verb | les-21 | `hij draait ... om` |
 | opsturen | to send | отправлять | separable verb | les-21, les-24 | `ik stuur ... op` Perfectum: heeft opgestuurd. |
@@ -1266,7 +1266,7 @@ Columns:
 | zich verheugen op | — | с радостью ждать, предвкушать | reflexive verb | les-22, les-38 | Verheug jij je op de vakantie? |
 | elektrisch | — | электрический; с помощью электричества | adjective/adverb | les-22 | zich elektrisch scheren — бриться электробритвой |
 | helemaal | — | совсем, полностью | adverb | les-22 | helemaal fit |
-| fit | — | бодрый, в хорошей форме | adjective | les-22 | We voelen ons fit. |
+| fit | — | бодрый, в хорошей форме | adjective | les-22, les-43 | We voelen ons fit. [les-43] fit blijven — оставаться в форме |
 | het lawaai | — | шум | noun | les-22 | het lawaai bij de buren |
 | vreselijk | — | ужасный; ужасно, очень сильно | adjective/adverb | les-22 | zich vreselijk ergeren |
 | de treinvertraging | — | задержка поезда | noun | les-22 | Мн. ч.: de treinvertragingen. |
@@ -1359,7 +1359,7 @@ Columns:
 | de zuigtablet | — | пастилка, таблетка для рассасывания | noun | les-24 | Мн. ч.: de zuigtabletten. |
 | de warme drank | — | тёплый напиток | phrase | les-24 | Мн. ч.: de warme dranken. |
 | rust nodig hebben | — | нуждаться в отдыхе | phrase | les-24 | Ik heb wat rust nodig. |
-| uitrusten | — | отдыхать | separable verb | les-24, les-28, les-35 | ik rust uit; heeft uitgerust; Rust goed uit! [les-28] rustte uit / rustten uit; heeft uitgerust. |
+| uitrusten | — | отдыхать | separable verb | les-24, les-28, les-35, les-43 | ik rust uit; heeft uitgerust; Rust goed uit! [les-28] rustte uit / rustten uit; heeft uitgerust. [les-43] om uit te rusten |
 | het perfectum | — | перфект, завершённое прошедшее время | grammar term | les-24, les-28, les-29, les-30, les-32, les-34, les-36, les-37, les-38, les-39 | hebben / zijn + voltooid deelwoord. [les-34] is begonnen, heeft gedronken [les-38] Полное название — de voltooid tegenwoordige tijd. |
 | het voltooid deelwoord | — | причастие прошедшего времени | grammar term | les-24, les-38 | Мн. ч.: de voltooide deelwoorden; gewerkt, ingenomen. |
 | al | — | уже | adverb | les-24 | Heb je al gegeten? |
@@ -1368,7 +1368,7 @@ Columns:
 | al lang | — | уже давно | phrase | les-24 | Ik woon hier al lang; не требует perfectum. |
 | worden | — | становиться | verb | les-24, les-27, les-28, les-29, les-39 | is geworden; Hij is ziek geworden. Повторение les-27: werd / werden; is geworden. [les-28] werd / werden; is geworden. De kinderen zijn moe geworden. [les-39] werd / werden · geworden |
 | leven | — | жить, быть живым | verb | les-24, les-25 | heeft geleefd; v в инфинитиве → -d. Imperfectum: leefde / leefden; учитываем v инфинитива. |
-| beloven | — | обещать | verb | les-24 | heeft beloofd; без дополнительного ge-. |
+| beloven | — | обещать | verb | les-24, les-43 | heeft beloofd; без дополнительного ge-. [les-43] beloven iemand te helpen |
 | vieren | — | праздновать | verb | les-24, les-37 | heeft gevierd. [les-37] een feest vieren |
 | de wedstrijd | — | матч, соревнование | noun | les-24 | Мн. ч.: de wedstrijden. |
 | sturen | — | отправлять | verb | les-24, les-37 | heeft gestuurd; een e-mail sturen. [les-37] een bericht sturen |
@@ -1410,7 +1410,7 @@ Columns:
 | ooit | — | когда-либо; однажды | adverb | les-26, les-35 | Ik heb ooit in Utrecht gewoond. |
 | nog nooit | — | ещё никогда | phrase | les-26, les-35 | Ik ben nog nooit in Parijs geweest. |
 | ontmoeten | — | встречать, знакомиться с | verb | les-26, les-39 | ontmoette / ontmoetten; heeft ontmoet; без ge-. |
-| proberen | — | пробовать, пытаться | verb | les-26, les-31 | probeerde / probeerden; heeft geprobeerd. |
+| proberen | — | пробовать, пытаться | verb | les-26, les-31, les-43 | probeerde / probeerden; heeft geprobeerd. [les-43] proberen (om) iets te doen |
 | bang zijn voor | — | бояться кого-либо / чего-либо | phrase | les-26 | Ik ben bang voor honden. |
 | allergisch zijn voor | — | иметь аллергию на | phrase | les-26 | Ik ben allergisch voor melk. |
 | gek zijn op | — | обожать | phrase | les-26, les-39 | Ik ben gek op kaas. [les-39] Ik ben gek op de muziek van mijn buren. |
@@ -1436,7 +1436,7 @@ Columns:
 
 | Dutch | English | Russian | Type | Lesson | Notes |
 | --- | --- | --- | --- | --- | --- |
-| beginnen | — | начинать | verb | les-27, les-28, les-29, les-34, les-35 | begon / begonnen; is begonnen. [les-28] begon / begonnen; is begonnen. De les is al begonnen. [les-34] begon / begonnen; is begonnen |
+| beginnen | — | начинать | verb | les-27, les-28, les-29, les-34, les-35, les-43 | begon / begonnen; is begonnen. [les-28] begon / begonnen; is begonnen. De les is al begonnen. [les-34] begon / begonnen; is begonnen [les-43] beginnen te regenen |
 | blijven | — | оставаться | verb | les-27, les-28, les-29, les-30 | bleef / bleven; is gebleven. [les-28] bleef / bleven; is gebleven. Mijn zus is in de keuken gebleven. |
 | denken | — | думать | verb | les-27, les-39, les-41 | dacht / dachten; heeft gedacht. [les-39] dacht / dachten · gedacht [les-41] denken aan iemand — думать о ком-либо, вспоминать кого-либо |
 | kijken | — | смотреть | verb | les-27, les-30 | keek / keken; heeft gekeken. |
@@ -1496,12 +1496,12 @@ Columns:
 | verschijnen | — | появляться | verb | les-28, les-30 | verscheen / verschenen; is verschenen. Er is een bericht op de computer verschenen. |
 | vluchten | — | убегать, спасаться бегством | verb | les-28, les-30 | vluchtte / vluchtten; is gevlucht. De kat is naar de tuin gevlucht. |
 | ontkomen | — | избежать опасности, спастись | verb | les-28, les-30 | ontkwam / ontkwamen; is ontkomen. De hond is aan het gevaar ontkomen. |
-| blijken | — | оказываться, выясняться | verb | les-28, les-30 | bleek / bleken; is gebleken. Dat is later gebleken. |
+| blijken | — | оказываться, выясняться | verb | les-28, les-30, les-43 | bleek / bleken; is gebleken. Dat is later gebleken. [les-43] waar blijken te zijn |
 | gebeuren | — | происходить | verb | les-28, les-29, les-30, les-38 | gebeurde / gebeurden; is gebeurd. Er is iets op school gebeurd. |
 | voorvallen | — | случаться | verb | les-28, les-30 | viel voor / vielen voor; is voorgevallen. Er is iets vervelends in de bus voorgevallen. |
 | lukken | — | удаваться, получаться | verb | les-28, les-30, les-34 | lukte / lukten; is gelukt. Het huiswerk is goed gelukt. [les-34] Dat lukt wel. Het is gelukt. |
-| mislukken | — | не удаваться | verb | les-28, les-30 | mislukte / mislukten; is mislukt. De taart is mislukt. |
-| slagen | — | сдавать экзамен, достигать цели | verb | les-28, les-29, les-39, les-41 | slaagde / slaagden; is geslaagd. Mijn broer is voor het examen geslaagd. |
+| mislukken | — | не удаваться | verb | les-28, les-30, les-43 | mislukte / mislukten; is mislukt. De taart is mislukt. |
+| slagen | — | сдавать экзамен, достигать цели | verb | les-28, les-29, les-39, les-41, les-43 | slaagde / slaagden; is geslaagd. Mijn broer is voor het examen geslaagd. [les-43] voor een examen slagen |
 | zakken | — | опускаться; проваливать экзамен | verb | les-28, les-29 | zakte / zakten; is gezakt. De cursist is voor het examen gezakt. |
 | tegenvallen | — | разочаровывать, не оправдывать ожиданий | verb | les-28, les-30 | viel tegen / vielen tegen; is tegengevallen. Het eten is tegengevallen. |
 | afstuderen | — | оканчивать вуз | verb | les-28 | studeerde af / studeerden af; is afgestudeerd. Mijn dochter is vorig jaar afgestudeerd. |
@@ -1526,12 +1526,12 @@ Columns:
 | Het hangt ervan af. | — | Это зависит от обстоятельств. | phrase | les-28 | Устойчивая фраза; afhangen: hing af, heeft afgehangen. |
 | duidelijk | — | ясный, понятный | adjective/adverb | les-28 | De uitleg is duidelijk. |
 | onduidelijk | — | неясный, непонятный | adjective/adverb | les-28 | Het antwoord is onduidelijk. |
-| mogelijk | — | возможный; возможно | adjective/adverb | les-28, les-31 | Dat is mogelijk. |
+| mogelijk | — | возможный; возможно | adjective/adverb | les-28, les-31, les-43 | Dat is mogelijk. |
 | Wat is het dat nou? | — | Что это такое? (с заминкой) | phrase | les-28 | На стикере именно эта разговорная формулировка; нейтральнее: Wat is dat nou? |
 | het gangpad | — | проход между рядами | noun | les-28 | Мн. ч.: de gangpaden; aan het gangpad. |
 | de handbagage | — | ручная кладь | noun | les-28 | Обычно без мн. ч.; alleen handbagage. |
 | de koffer | — | чемодан | noun | les-28, les-35, les-36 | Мн. ч.: de koffers. |
-| belangrijk | — | важный | adjective | les-28, les-29 | belangrijker; het belangrijkst. |
+| belangrijk | — | важный | adjective | les-28, les-29, les-43 | belangrijker; het belangrijkst. |
 | bij het raam | — | у окна | phrase | les-28 | Ik zit bij het raam. |
 | aan het gangpad | — | у прохода | phrase | les-28 | Ik zit aan het gangpad. |
 | de trein missen | — | опоздать на поезд | verb phrase | les-28 | heeft de trein gemist. |
@@ -1551,7 +1551,7 @@ Columns:
 | de tablet | — | планшет | noun | les-29 | Мн. ч.: de tablets; в значении устройства. |
 | het navigatiesysteem | — | навигатор, навигационная система | noun | les-29 | Мн. ч.: de navigatiesystemen. |
 | de zonnebrandcrème | — | солнцезащитный крем | noun | les-29 | Обычно вещество без неопределённого артикля. |
-| de krant | — | газета | noun | les-29 | Мн. ч.: de kranten. |
+| de krant | — | газета | noun | les-29, les-43 | Мн. ч.: de kranten. |
 | het snoep | — | сладости | noun | les-29 | Собирательное неисчисляемое; отдельная конфета — het snoepje. |
 | het rijbewijs | — | водительское удостоверение | noun | les-29, les-31 | Мн. ч.: de rijbewijzen. |
 | het buitenlandse geld | — | иностранная валюта | phrase | les-29 | Сочетание из источника; het geld — деньги, buitenlands — иностранный. |
@@ -1583,7 +1583,7 @@ Columns:
 | de reden | — | причина | noun | les-29, les-30 | Мн. ч.: de redenen; met omdat geef je een reden. |
 | de rest | — | остальная часть | noun | les-29, les-30, les-31 | В схеме порядка слов: остальные члены предложения. |
 | Vul het schema in. | — | Заполните таблицу. | instruction | les-29, les-32, les-34, les-36 | Формулировка со скриншота 2. [les-34] Инструкция с таблицей глаголов |
-| Welk woord past in de zin? | — | Какое слово подходит в предложение? | instruction | les-29, les-31 | Формулировка со скриншота 7. |
+| Welk woord past in de zin? | — | Какое слово подходит в предложение? | instruction | les-29, les-31, les-43 | Формулировка со скриншота 7. |
 | Maak zinnen. | — | Составьте предложения. | instruction | les-29 | Формулировка со скриншотов 7–8. |
 | Begin met tijd of plaats. | — | Начните с указания времени или места. | instruction | les-29 | Формулировка со скриншота 8. |
 
@@ -1596,7 +1596,7 @@ Columns:
 | glijden | — | скользить | verb | les-30 | gleed / gleden; is van de stoel gegleden — перемещение; heeft gegleden — процесс. |
 | knijpen | — | щипать, сжимать | verb | les-30 | kneep / knepen; heeft geknepen. |
 | lijden | — | страдать | verb | les-30 | leed / leden; heeft geleden. |
-| lijken | — | казаться | verb | les-30 | leek / leken; heeft geleken. |
+| lijken | — | казаться | verb | les-30, les-43 | leek / leken; heeft geleken. [les-43] moe lijken te zijn |
 | schijnen | — | светить | verb | les-30 | scheen / schenen; heeft geschenen. |
 | slijpen | — | точить | verb | les-30 | sleep / slepen; heeft geslepen. |
 | strijden | — | бороться | verb | les-30 | streed / streden; heeft gestreden. |
@@ -1665,7 +1665,7 @@ Columns:
 | met niemand iets te maken hebben | — | ни с кем не иметь дела | phrase | les-31 | Устойчивое выражение из Dan heb ik met niemand wat te maken; wat здесь = iets. |
 | de spits | — | час пик | noun | les-31 | in de spits |
 | stamvol | — | переполненный, битком набитый | adjective | les-31 | De bus is stamvol. |
-| tegenwoordig | — | сейчас, в настоящее время | adverb | les-31 | Tegenwoordig reis ik met de trein. |
+| tegenwoordig | — | сейчас, в настоящее время | adverb | les-31, les-43 | Tegenwoordig reis ik met de trein. |
 | zo | — | очень быстро, вмиг | adverb | les-31 | В этом значении: Ik ben zo terug. Другие значения зависят от контекста. |
 | af en toe | — | время от времени | phrase | les-31 | Af en toe neem ik de bus. |
 | de omleiding | — | объезд, обходной маршрут | noun | les-31 | Мн. ч.: de omleidingen. |
@@ -1713,7 +1713,7 @@ Columns:
 | verbieden | — | запрещать | verb | les-32 | verbood / verboden; heeft verboden; без ge-. |
 | verliezen | — | терять; проигрывать | verb | les-32 | verloor / verloren; heeft verloren; без ge-. |
 | vliegen | — | летать | verb | les-32 | vloog / vlogen; is naar Rome gevlogen — направление; heeft een uur gevlogen — длительность деятельности. |
-| besluiten | — | решать, принимать решение | verb | les-32 | besloot / besloten; heeft besloten; без ge-; besluiten dat ... — решить, что ... |
+| besluiten | — | решать, принимать решение | verb | les-32, les-43 | besloot / besloten; heeft besloten; без ge-; besluiten dat ... — решить, что ... [les-43] besluiten (om) iets te doen |
 | buigen | — | сгибать; сгибаться, наклоняться | verb | les-32 | boog / bogen; heeft gebogen; een knie buigen. |
 | duiken | — | нырять | verb | les-32 | dook / doken; is in het water gedoken — направление; heeft gedoken — занятие дайвингом. |
 | fluiten | — | свистеть | verb | les-32 | floot / floten; heeft gefloten; een lied fluiten. |
@@ -1763,7 +1763,7 @@ Columns:
 | nergens | — | нигде; никуда | adverb | les-33, les-35, les-42 | nergens vinden; nergens naartoe gaan. Не требует дополнительного niet. |
 | overal | — | везде, повсюду | adverb | les-33, les-35 | overal zoeken; overal heen gaan. |
 | heen | — | туда, в направлении места | adverb | les-33, les-35 | Waar ga je heen? Сочетается с обозначением направления. |
-| de zomervakantie | — | летние каникулы; летний отпуск | noun | les-33, les-35, les-38 | Мн. ч.: de zomervakanties; in de zomervakantie. |
+| de zomervakantie | — | летние каникулы; летний отпуск | noun | les-33, les-35, les-38, les-43 | Мн. ч.: de zomervakanties; in de zomervakantie. |
 | het strand | — | пляж | noun | les-33 | Мн. ч.: de stranden; op het strand. |
 | de strandwandeling | — | прогулка по пляжу | noun | les-33 | Мн. ч.: de strandwandelingen; een strandwandeling maken. |
 | het uitje | — | небольшая поездка; выход куда-либо для отдыха | noun | les-33 | Мн. ч.: de uitjes. Здесь не уменьшительное от ui — лук. |
@@ -1779,7 +1779,7 @@ Columns:
 | de huifkar | — | крытая повозка | noun | les-33 | Мн. ч.: de huifkarren; op een huifkar rijden. |
 | prachtig | — | великолепный, прекрасный | adjective | les-33, les-35 | een prachtig gebouw. |
 | het openluchtmuseum | — | музей под открытым небом | noun | les-33 | Мн. ч.: de openluchtmusea. |
-| kennismaken met | — | знакомиться с | separable verb phrase | les-33 | maakt kennis met; maakte kennis met; heeft kennisgemaakt met. Здесь знакомство с обычаями и традициями; также с людьми. |
+| kennismaken met | — | знакомиться с | separable verb phrase | les-33, les-43 | maakt kennis met; maakte kennis met; heeft kennisgemaakt met. Здесь знакомство с обычаями и традициями; также с людьми. [les-43] kennis te maken met |
 | het gebruik | — | обычай | noun | les-33 | Мн. ч.: de gebruiken. В источнике oude Nederlandse gebruiken; не глагол gebruiken. |
 | de traditie | — | традиция | noun | les-33 | Мн. ч.: de tradities. |
 | historisch | — | исторический | adjective | les-33 | historische gebouwen. |
@@ -1830,7 +1830,7 @@ Columns:
 | binnen | — | в пределах, внутри | preposition | les-33 | binnen Europa — в пределах Европы. Отдельно от наречия binnen. |
 | buiten | — | за пределами, вне | preposition | les-33 | buiten Europa — за пределами Европы. Отдельно от наречия buiten. |
 | vroeger | — | прежний, бывший | adjective | les-33 | de vroegere Zuiderzee. Отдельно от наречия vroeger — раньше. |
-| om … te | — | чтобы; конструкция с инфинитивом для цели или оценки действия | grammar phrase | les-33 | Базовая тема введена по просьбе пользователя в les-33: om brood te kopen; leuk om te reizen; om vroeg op te staan. |
+| om … te | — | чтобы; конструкция с инфинитивом для цели или оценки действия | grammar phrase | les-33, les-43 | Базовая тема введена по просьбе пользователя в les-33: om brood te kopen; leuk om te reizen; om vroeg op te staan. [les-43] Цель и степень. В ряде пояснительных оборотов om можно опустить. |
 
 ## Les 34
 
@@ -1965,7 +1965,7 @@ Columns:
 | iets achter de rug hebben | — | иметь что-либо позади (например, поездку) | verb phrase | les-36 | De reis is voorbij. Ik heb de reis achter de rug. |
 | gewend zijn aan | — | быть привыкшим к чему-либо | verb phrase | les-36 | Ik ben gewend aan de trein. |
 | breken | — | ломать, разбивать | verb | les-36, les-37 | brak / braken; heeft iets gebroken; de fles is gebroken |
-| bespreken | — | обсуждать | verb | les-36 | besprak / bespraken; heeft besproken |
+| bespreken | — | обсуждать | verb | les-36, les-43 | besprak / bespraken; heeft besproken |
 | deelnemen | — | участвовать | separable verb | les-36, les-37 | deelnemen aan; nam deel / namen deel; heeft deelgenomen |
 | ontbreken | — | отсутствовать, недоставать | verb | les-36 | ontbrak / ontbraken; heeft ontbroken |
 | steken | — | засовывать, колоть | verb | les-36 | stak / staken; heeft gestoken. Iets in een tas steken — засунуть что-либо в сумку. |
@@ -1984,7 +1984,7 @@ Columns:
 | het adverbium | — | наречие | grammar term | les-36 | То же, что het bijwoord. |
 | de betekenis | — | значение слова | noun | les-36 | de betekenissen; de betekenis van een woord |
 | Bekijk het schema. | — | Рассмотрите таблицу. | instruction | les-36 | Инструкция к схеме со значениями toen. |
-| Zeg in het Nederlands. | — | Скажите по-нидерландски. | instruction | les-36 | Инструкция к устному переводу. |
+| Zeg in het Nederlands. | — | Скажите по-нидерландски. | instruction | les-36, les-43 | Инструкция к устному переводу. |
 | het landschap | — | пейзаж, ландшафт | noun | les-36 | het platte landschap; de landschappen |
 | plat | — | плоский, равнинный | adjective | les-36 | plat land; een plat landschap |
 | de nicht | niece, female cousin | племянница, двоюродная сестра | noun | les-36 | В диалоге Тьерд — дядя Амиры, поэтому zijn nicht означает «его племянница». Мн. ч. de nichten. |
@@ -2109,7 +2109,7 @@ Columns:
 | de wandelreis | — | пешее путешествие | noun | les-39 | — |
 | de beurs | — | ярмарка, выставка | noun | les-39 | — |
 | geïnteresseerd zijn in | — | интересоваться чем-либо | verb phrase | les-39 | — |
-| het buitenland | — | зарубежье, заграница | noun | les-39 | — |
+| het buitenland | — | зарубежье, заграница | noun | les-39, les-43 | — |
 | reageren op | — | реагировать на | verb | les-39 | — |
 | Leuk je te ontmoeten. | — | Приятно познакомиться. (с ontmoeten) | phrase | les-39 | — |
 | sinds kort | — | с недавних пор | phrase | les-39 | — |
@@ -2252,3 +2252,47 @@ Columns:
 | de receptie | — | стойка регистрации | noun | les-42 | zich bij de receptie melden |
 | het stukje | — | кусочек | noun | les-42 | Мн. ч. de stukjes · een stukje appel |
 | Vul het goede pronomen in. | — | Вставьте подходящее местоимение. | instruction | les-42 | Естественная форма инструкции. На доске: «vul met het goede pronomen in». |
+
+## Les 43
+
+| Dutch | English | Russian | Type | Lesson | Notes |
+| --- | --- | --- | --- | --- | --- |
+| weigeren | — | отказываться | verb | les-43 | weigerde · heeft geweigerd · weigeren te betalen |
+| verwachten | — | ожидать, рассчитывать | verb | les-43 | verwachtte · heeft verwacht · verwachten iets te krijgen |
+| durven | — | осмеливаться, решаться | verb | les-43 | durfde · durven te vragen |
+| hopen | — | надеяться | verb | les-43 | hoopte · heeft gehoopt · hopen werk te vinden |
+| dreigen | — | угрожать, грозить | verb | les-43 | dreigde · heeft gedreigd · dreigen te vertrekken |
+| de wens | — | желание | noun | les-43 | de wensen · de wens om te reizen |
+| de behoefte | — | потребность | noun | les-43 | de behoeften / behoeftes · de behoefte om te praten |
+| de poging | — | попытка | noun | les-43 | de pogingen · een poging om te winnen |
+| de neiging | — | склонность | noun | les-43 | de neigingen · de neiging om iemand te onderbreken |
+| van plan zijn | — | собираться, планировать | verb phrase | les-43 | Ik ben van plan (om) te verhuizen. |
+| zin hebben om … te | — | хотеться что-либо сделать | verb phrase | les-43 | Ik heb zin om te wandelen. |
+| zin hebben in | — | хотеться чего-либо | verb phrase | les-43 | Ik heb zin in een kopje koffie. |
+| onmogelijk | — | невозможный, невозможно | adjective/adverb | les-43 | Het is onmogelijk om daar te parkeren. |
+| verstandig | — | разумный, разумно | adjective | les-43 | Het is verstandig om te sparen. |
+| meewerken | — | сотрудничать, участвовать в общей работе | separable verb | les-43 | werkte mee · heeft meegewerkt · aan iets mee te werken |
+| opnemen | — | брать трубку | separable verb | les-43 | nam op · heeft opgenomen · de telefoon op te nemen |
+| voorbereiden | — | подготавливать что-либо | separable verb | les-43 | bereidde voor · heeft voorbereid · iets voor te bereiden |
+| te | — | слишком | adverb | les-43 | te koud · te veel werk · te weinig tijd |
+| er is veel te doen | — | много дел, есть чем заняться | phrase | les-43 | Вариант с отрицанием — er is niets te doen. |
+| er is niets te doen | — | нечего делать | phrase | les-43 | In dit dorp is er niets te doen. |
+| sparen voor | — | копить на | verb phrase | les-43 | spaarde · heeft gespaard · voor een fiets sparen |
+| slim | — | умный, с умом | adjective/adverb | les-43 | slim met geld omgaan |
+| omgaan met | — | обращаться с чем-либо | separable verb phrase | les-43 | ging om · is omgegaan · met geld om te gaan |
+| rijk | — | богатый | adjective | les-43 | rijker · het rijkst |
+| het abonnement | — | подписка, абонемент | noun | les-43 | de abonnementen · een abonnement op een krant nemen |
+| de verzekering | — | страховка, страхование | noun | les-43 | de verzekeringen · een verzekering aanvragen |
+| aanvragen | — | подавать заявку на, запрашивать | separable verb | les-43 | vroeg aan · heeft aangevraagd · aan te vragen |
+| geschikt | — | подходящий | adjective | les-43 | een geschikte baan |
+| de budgetcoach | — | консультант по личному бюджету | noun | les-43 | de budgetcoaches |
+| de inkomsten | — | доходы | noun | les-43 | Множественное число. Inkomsten en uitgaven. |
+| de uitgave | — | расход, трата | noun | les-43 | de uitgaven · vaste uitgaven |
+| het speelgoed | — | игрушки | noun | les-43 | Собирательное, обычно в единственном числе. |
+| het salaris | — | зарплата | noun | les-43 | de salarissen · een hoger salaris |
+| verdorie | — | чёрт возьми | interjection | les-43 | Мягкое восклицание досады. |
+| verbazen | — | удивлять | verb | les-43 | verbaasde · heeft verbaasd · iemand verbazen |
+| onderbreken | — | перебивать, прерывать | verb | les-43 | onderbrak · heeft onderbroken · iemand onderbreken |
+| het substantief | — | существительное | grammar term | les-43 | de substantieven |
+| Gebruik de constructie om … te. | — | Используйте конструкцию om … te. | instruction | les-43 | Указание к переводу. |
+| uitzetten | — | выключать | separable verb | les-43 | zette uit · heeft uitgezet · de telefoon uit te zetten |
