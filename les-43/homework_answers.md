@@ -15,7 +15,8 @@
 9. dreigt
 10. lijkt
 11. blijkt
-12. beginnen · voor te bereiden
+12. beginnen · te maken
+    *Het ontbijt maken* — готовить завтрак. *Het ontbijt voorbereiden* — заняться подготовкой к завтраку, например заранее подготовить продукты.
 13. wens
 14. behoefte
 15. poging · mislukt
