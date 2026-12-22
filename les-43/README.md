@@ -55,6 +55,10 @@
 | toegestaan, verboden | разрешено, запрещено |
 | belangrijk, verstandig | важно, разумно |
 
+**Как найти подлежащее, если внутри него есть оборот с om … te?** Фразу с пятого скриншота «Их решение остаться дома всех удивило» можно перевести так — *Hun beslissing om thuis te blijven verbaasde iedereen.*
+
+Уберём пояснение — *Hun beslissing verbaasde iedereen.* Что именно они решили? *Om thuis te blijven* — остаться дома. Первую позицию целиком занимает подлежащее **hun beslissing om thuis te blijven**. На второй позиции стоит глагол. Он согласуется со словом *beslissing* в единственном числе — *verbaast* («удивляет») в настоящем времени и *verbaasde* («удивило») в imperfectum.
+
 Новые примеры — *Zijn poging om de fiets te repareren is mislukt.* Его попытка починить велосипед не удалась. *Ik vind het leuk om met de buren te praten.* Мне нравится разговаривать с соседями. При личной оценке сохраняйте *het* в *ik vind het leuk*.
 
 Отдельно запомните две модели со словом *zin*. Перед предметом ставим *in* — *Ik heb zin in een kopje koffie.* Если хочется что-то сделать, удобно использовать *om … te* — *Ik heb zin om koffie te drinken.*
