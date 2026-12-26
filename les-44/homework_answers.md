@@ -52,7 +52,7 @@
 46. Het is **te koud** om **buiten** te eten.
 47. Ik heb **zin om** met jou **naar de bioscoop te gaan**.
 48. Ook op vakantie is het **belangrijk** om **gezond te eten**.
-49. Mijn collega’s **weigeren** aan het nieuwe **project** **mee te werken**.
+49. Mijn collega’s **weigeren aan** het nieuwe **project** **mee te werken**.
 50. In de trein is het **verboden** om **te roken**.
 51. Waarom **vergeet** jij vaak **jouw / je huiswerk te maken**?
 52. Onze vrienden **komen** op woensdag bij ons **eten**.

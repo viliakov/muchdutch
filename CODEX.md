@@ -173,10 +173,11 @@ If the task requires a particular Dutch form, name it (for example, «Испол
 - Distinguish locative `hier` / `daar` / `er` from impersonal subject `het` in weather and temperature expressions: `het is koud`; a place word does not replace that subject.
 - Apply these hints to newly generated work. Do not rewrite existing examples solely for this rule unless the user requests it.
 
-### Ambiguous verb choices in translation exercises
+### Ambiguous verb choices in translation and gap-fill exercises
 
-- If a translation prompt leaves a choice between different Dutch verbs or constructions, but the key expects a particular one, make that choice clear with a short Russian-labelled infinitive hint. In particular, population statements such as «В городе 18000 жителей» can use `hebben` (a town has inhabitants) or `wonen` (people live in a town); specify the verb used in the key rather than making the learner guess it.
-- Keep hints limited to the intended verb, without revealing its grammatical form or the full translation. Continue to preserve initial adverbials and correct word order in the answer. This does not override independent choice of conjunctions and modal verbs in their dedicated exercises.
+- When a Russian cue allows several natural Dutch verbs or constructions and the exercise targets one of them, give only the intended infinitive in a short hint next to that cue. Leave the preposition, conjugation and word order to the learner. In a multi-part item, make clear which part the hint applies to.
+- For sports, clubs and music lessons, use «Подсказка — *doen*.» for `aan … doen`, «Подсказка — *zitten*.» for `op … zitten` or `bij … zitten`, and «Подсказка — *gaan*.» for `naar … gaan`. Give enough context to choose the preposition. For «В городе 18000 жителей», specify `hebben` or `wonen` according to the intended construction. Preserve initial adverbials and correct word order in the answer.
+- Skip a hint if the verb is already supplied or the infinitive alone would give away the entire answer to that cue. A plural form may match the infinitive when the learner still has to supply the rest of the construction. Preserve independent choice of conjunctions and modal verbs in their dedicated exercises.
 - A different verb or construction is not automatically an error: accept grammatically correct translations that preserve the source meaning, and distinguish a valid alternative from failure to practise an explicitly requested verb. In exercises targeting another skill, such as number spelling, explain relevant alternatives in the key.
 
 ### Unambiguous Russian question and address prompts
